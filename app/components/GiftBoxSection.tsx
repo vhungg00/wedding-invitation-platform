@@ -136,8 +136,8 @@ function GiftBoxContent({
     ? removeVietnameseTones(guest.name)
     : "";
   const transferContent = guestCleanName
-    ? `MUNG CUOI HUNG LY ${guestCleanName}`
-    : "MUNG CUOI HUNG LY";
+    ? `MUNG CUOI PHU OANH ${guestCleanName}`
+    : "MUNG CUOI PHU OANH";
 
   // Tạo URL VietQR chuẩn
   const rawBankName = (currentAccount.bankName || "MB").toUpperCase().trim();

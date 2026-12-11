@@ -13,9 +13,10 @@ import WaxSealEnvelope from "./components/WaxSealEnvelope";
 import PhotoAlbum from "./components/PhotoAlbum";
 import PersonalizedGreeting from "./components/PersonalizedGreeting";
 import RsvpSection from "./components/RsvpSection";
-// import GiftBoxSection from "./components/GiftBoxSection";
+import GiftBoxSection from "./components/GiftBoxSection";
 import FloatingWishes from "./components/FloatingWishes";
 import defaultWeddingData from "@/data/wedding-data.json";
+import { toEmbedMapUrl, toDirectionMapUrl } from "@/lib/mapUrl";
 
 export default function Home() {
   const [weddingData, setWeddingData] = useState<any>(defaultWeddingData);
@@ -61,9 +62,9 @@ export default function Home() {
 
   const primaryAddress =
     leThanhHon?.address || weddingData.groom?.address || "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội";
-  const googleMapsDirectionUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
-    primaryAddress
-  )}`;
+  const rawMapUrl = leThanhHon?.mapUrl || tiecMung?.mapUrl || "";
+  const embedMapUrl = toEmbedMapUrl(rawMapUrl, primaryAddress);
+  const googleMapsDirectionUrl = toDirectionMapUrl(rawMapUrl, primaryAddress);
 
   return (
     <div
@@ -585,10 +586,10 @@ export default function Home() {
               </div>
             )}
 
-            {(leThanhHon?.mapUrl || tiecMung?.mapUrl) && (
+            {embedMapUrl && (
               <div className="w-full rounded-2xl overflow-hidden border border-[#E6D5B8] shadow-inner">
                 <iframe
-                  src={leThanhHon?.mapUrl || tiecMung?.mapUrl}
+                  src={embedMapUrl}
                   width="100%"
                   height="320"
                   style={{ border: 0 }}
@@ -621,7 +622,7 @@ export default function Home() {
         <FloatingWishes currentSide="nha-trai" />
 
         {/* Gift Box Section */}
-        {/* <GiftBoxSection defaultSide="nha-trai" data={weddingData} /> */}
+        <GiftBoxSection defaultSide="nha-trai" data={weddingData} />
 
         {/* Thank You Banner */}
         <div className="relative w-full py-8 overflow-hidden rounded-3xl my-8 border border-[#E6D5B8] shadow-lg">

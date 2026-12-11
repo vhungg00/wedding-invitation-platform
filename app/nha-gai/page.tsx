@@ -13,9 +13,10 @@ const CountdownTimer = dynamic(() => import("../components/CountdownTimer"), {
 import WaxSealEnvelope from "../components/WaxSealEnvelope";
 import PersonalizedGreeting from "../components/PersonalizedGreeting";
 import RsvpSection from "../components/RsvpSection";
-// import GiftBoxSection from "../components/GiftBoxSection";
+import GiftBoxSection from "../components/GiftBoxSection";
 import FloatingWishes from "../components/FloatingWishes";
 import defaultWeddingData from "@/data/wedding-data.json";
+import { toEmbedMapUrl, toDirectionMapUrl } from "@/lib/mapUrl";
 
 export default function NhaGaiPage() {
   const [data, setData] = useState<any>(defaultWeddingData);
@@ -60,9 +61,9 @@ export default function NhaGaiPage() {
 
   const primaryAddress =
     tiecVuQuy?.address || commonData.bride?.address || "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội";
-  const googleMapsDirectionUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
-    primaryAddress
-  )}`;
+  const rawMapUrl = tiecVuQuy?.mapUrl || leVuQuy?.mapUrl || "";
+  const embedMapUrl = toEmbedMapUrl(rawMapUrl, primaryAddress);
+  const googleMapsDirectionUrl = toDirectionMapUrl(rawMapUrl, primaryAddress);
 
   return (
     <div
@@ -580,10 +581,10 @@ export default function NhaGaiPage() {
               </div>
             )}
 
-            {(tiecVuQuy?.mapUrl || leVuQuy?.mapUrl) && (
+            {embedMapUrl && (
               <div className="w-full rounded-2xl overflow-hidden border border-[#E6D5B8] shadow-inner">
                 <iframe
-                  src={tiecVuQuy?.mapUrl || leVuQuy?.mapUrl}
+                  src={embedMapUrl}
                   width="100%"
                   height="320"
                   style={{ border: 0 }}
@@ -616,7 +617,7 @@ export default function NhaGaiPage() {
         <FloatingWishes currentSide="nha-gai" />
 
         {/* Gift Box Section */}
-        {/* <GiftBoxSection defaultSide="nha-gai" data={data} /> */}
+        <GiftBoxSection defaultSide="nha-gai" data={data} />
 
         {/* Thank You Banner */}
         <div className="relative w-full py-8 overflow-hidden rounded-3xl my-8 border border-[#E6D5B8] shadow-lg">
