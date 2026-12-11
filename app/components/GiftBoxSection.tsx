@@ -98,19 +98,19 @@ function GiftBoxContent({
   const nhaTraiAccount: BankAccountDisplay =
     (activeSideData.nhaTrai?.donation?.bankAccount as BankAccountDisplay) ||
     (activeSideData.donation?.bankAccounts?.[0] as BankAccountDisplay) || {
-      owner: "Chú rể Việt Hùng",
-      bankName: "MB Bank",
-      accountNumber: "0988688888",
-      accountName: "TA VIET HUNG",
+      owner: "Chú rể Trọng Phú",
+      bankName: "Đang cập nhật",
+      accountNumber: "Đang cập nhật",
+      accountName: "TRONG PHU",
       qrCodeUrl: activeSideData.qrCodeNhaTrai || "/qr.jpeg",
     };
 
   const nhaGaiAccount: BankAccountDisplay =
     (activeSideData.nhaGai?.donation?.bankAccount as BankAccountDisplay) || {
-      owner: "Cô dâu Xuân Ly",
-      bankName: "MB Bank",
-      accountNumber: "0988888888",
-      accountName: "NGUYEN XUAN LY",
+      owner: "Cô dâu Kim Oanh",
+      bankName: "Đang cập nhật",
+      accountNumber: "Đang cập nhật",
+      accountName: "KIM OANH",
       qrCodeUrl: activeSideData.qrCodeNhaGai || "/qr.jpeg",
     };
 

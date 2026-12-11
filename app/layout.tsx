@@ -42,7 +42,7 @@ export const viewport: Viewport = {
   maximumScale: 1,
 };
 
-const defaultSiteUrl = "https://damcuoihungly.vercel.app";
+const defaultSiteUrl = "https://damcuoiphuoanh.vercel.app";
 const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL
   ? process.env.NEXT_PUBLIC_SITE_URL
   : process.env.VERCEL_PROJECT_PRODUCTION_URL
@@ -54,7 +54,7 @@ const siteUrl = rawSiteUrl.replace(/\/$/, "");
 
 const ogImageAbsolute = weddingData.ogImageUrl?.startsWith("http")
   ? weddingData.ogImageUrl
-  : `${siteUrl}${weddingData.ogImageUrl || "/og-image.jpg"}?v=5`;
+  : `${siteUrl}${weddingData.ogImageUrl || "/og-image.jpg"}?v=1`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
     url: siteUrl,
     title: weddingData.nhaTrai?.title || weddingData.title,
     description: weddingData.nhaTrai?.description || weddingData.description,
-    siteName: "Thiệp Cưới Việt Hùng & Khánh Ly",
+    siteName: "Thiệp Cưới Trọng Phú & Kim Oanh",
     images: [
       {
         url: ogImageAbsolute,

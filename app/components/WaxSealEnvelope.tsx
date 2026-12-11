@@ -11,8 +11,8 @@ interface WaxSealEnvelopeProps {
 }
 
 function EnvelopeContent({
-  groomName = "Việt Hùng",
-  brideName = "Xuân Ly",
+  groomName = "Trọng Phú",
+  brideName = "Kim Oanh",
   weddingDate = "06 . 12 . 2026",
 }: WaxSealEnvelopeProps) {
   const pathname = usePathname();

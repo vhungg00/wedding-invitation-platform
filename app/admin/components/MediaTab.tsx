@@ -308,7 +308,7 @@ export default function MediaTab() {
           {/* Chú rể */}
           <div className="bg-white/95 rounded-2xl border border-rose-100 shadow-sm p-4 flex flex-col items-center text-center space-y-3">
             <div className="w-full flex items-center justify-between text-xs font-semibold text-gray-700 pb-2 border-b">
-              <span>🤵 Chú Rể (Việt Hùng)</span>
+              <span>🤵 Chú Rể (Trọng Phú)</span>
               <span className="text-[11px] text-gray-400">Fallback: /chu-re.JPG</span>
             </div>
 
@@ -345,7 +345,7 @@ export default function MediaTab() {
           {/* Cô dâu */}
           <div className="bg-white/95 rounded-2xl border border-rose-100 shadow-sm p-4 flex flex-col items-center text-center space-y-3">
             <div className="w-full flex items-center justify-between text-xs font-semibold text-gray-700 pb-2 border-b">
-              <span>👰 Cô Dâu (Xuân Ly)</span>
+              <span>👰 Cô Dâu (Kim Oanh)</span>
               <span className="text-[11px] text-gray-400">Fallback: /co-dau.JPG</span>
             </div>
 
@@ -448,7 +448,7 @@ export default function MediaTab() {
                 <span>🤵</span>
                 <span>Mã QR Nhà Trai</span>
               </div>
-              <h4 className="font-bold text-gray-800 text-sm">Tài khoản Chú rể Việt Hùng</h4>
+              <h4 className="font-bold text-gray-800 text-sm">Tài khoản Chú rể Trọng Phú</h4>
               <p className="text-xs text-gray-500">
                 Hiển thị khi khách quét mã hoặc chọn mừng phía Nhà Trai. Fallback: <code className="bg-gray-100 px-1 py-0.5 rounded font-mono">/qr.jpeg</code>.
               </p>
@@ -491,7 +491,7 @@ export default function MediaTab() {
                 <span>👰</span>
                 <span>Mã QR Nhà Gái</span>
               </div>
-              <h4 className="font-bold text-gray-800 text-sm">Tài khoản Cô dâu Xuân Ly</h4>
+              <h4 className="font-bold text-gray-800 text-sm">Tài khoản Cô dâu Kim Oanh</h4>
               <p className="text-xs text-gray-500">
                 Hiển thị khi khách quét mã hoặc chọn mừng phía Nhà Gái. Fallback: <code className="bg-gray-100 px-1 py-0.5 rounded font-mono">/qr.jpeg</code>.
               </p>

@@ -21,7 +21,7 @@ async function main() {
         {
           name: "Nguyễn Mai Phương",
           relationship: "Bạn Cô Dâu",
-          content: "Chúc Xuân Ly của chúng mình luôn là cô dâu xinh đẹp và hạnh phúc nhất trần đời! Yêu hai bạn thật nhiều 💕",
+          content: "Chúc Kim Oanh của chúng mình luôn là cô dâu xinh đẹp và hạnh phúc nhất trần đời! Yêu hai bạn thật nhiều 💕",
           hearts: 12,
           side: "nha-gai",
           isApproved: true,

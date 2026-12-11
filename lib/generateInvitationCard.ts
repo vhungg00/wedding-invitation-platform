@@ -82,7 +82,7 @@ export async function generateInvitationCardBlob(
   origin?: string
 ): Promise<{ blob: Blob; dataUrl: string; filename: string }> {
   const siteOrigin =
-    origin || (typeof window !== "undefined" ? window.location.origin : "https://damcuoihungly.vercel.app");
+    origin || (typeof window !== "undefined" ? window.location.origin : "https://damcuoiphuoanh.vercel.app");
 
   const isNhaGai = guest.side === "nha-gai";
   const path = isNhaGai ? "/nha-gai" : "";
@@ -219,7 +219,7 @@ export async function generateInvitationCardBlob(
   ctx.letterSpacing = "0px";
 
   // Tên Cô Dâu & Chú Rể
-  const coupleNames = isNhaGai ? "Xuân Ly  &  Việt Hùng" : "Việt Hùng  &  Khánh Ly";
+  const coupleNames = isNhaGai ? "Kim Oanh  &  Trọng Phú" : "Trọng Phú  &  Kim Oanh";
   ctx.fillStyle = "#B91C1C";
   ctx.font = "italic 46px 'Imperial Script', 'Georgia', serif";
   ctx.fillText(coupleNames, rightCenterX, 152);
@@ -301,8 +301,8 @@ export async function generateInvitationCardBlob(
     : "(Tức ngày 28 tháng 10 năm Bính Ngọ)";
   const venueTitle = isNhaGai ? "Tại: Gia đình Nhà Gái" : "Tại: Gia đình Nhà Trai";
   const addressText = isNhaGai
-    ? "1003 Lê Thanh, P. Cam Đường, Lào Cai"
-    : "Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai";
+    ? "KDC 3, TDP Đại Phẩm, P. Chương Mỹ, Hà Nội"
+    : "Thôn Tân Long, Quảng Bị, TP. Hà Nội";
 
   ctx.fillStyle = "#9A6B3B";
   ctx.font = "700 13px sans-serif";

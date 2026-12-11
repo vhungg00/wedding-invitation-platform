@@ -2,8 +2,8 @@ import { cookies } from "next/headers";
 import { SignJWT, jwtVerify } from "jose";
 
 const ADMIN_USERNAME = process.env.ADMIN_USERNAME || "admin";
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "hungly2026";
-const AUTH_SECRET = process.env.AUTH_SECRET || "wedding-secret-token-hungly-2026";
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "phuoanh2026";
+const AUTH_SECRET = process.env.AUTH_SECRET || "wedding-secret-token-phuoanh-2026";
 const COOKIE_NAME = "wedding_admin_session";
 
 // Chuyển secret key thành Uint8Array cho Web Crypto API

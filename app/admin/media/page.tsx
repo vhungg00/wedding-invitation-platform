@@ -634,7 +634,7 @@ export default function MediaStudioPage() {
               <div className="w-full flex items-center justify-between pb-2 border-b text-xs font-bold text-gray-700">
                 <span className="flex items-center gap-1.5">
                   <span>🤵</span>
-                  <span>Chú Rể (Việt Hùng)</span>
+                  <span>Chú Rể (Trọng Phú)</span>
                 </span>
                 <span className="text-[10px] px-2 py-0.5 rounded-full bg-rose-100 text-rose-700">3:4</span>
               </div>
@@ -657,7 +657,7 @@ export default function MediaStudioPage() {
 
                 <button
                   type="button"
-                  onClick={() => setPreviewModalImg({ src: groomAvatar, title: "Ảnh Chú Rể Việt Hùng" })}
+                  onClick={() => setPreviewModalImg({ src: groomAvatar, title: "Ảnh Chú Rể Trọng Phú" })}
                   className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 hover:bg-black/80 text-white opacity-0 group-hover:opacity-100 transition shadow-xs cursor-pointer"
                   title="Xem to ảnh"
                 >
@@ -697,7 +697,7 @@ export default function MediaStudioPage() {
               <div className="w-full flex items-center justify-between pb-2 border-b text-xs font-bold text-gray-700">
                 <span className="flex items-center gap-1.5">
                   <span>👰</span>
-                  <span>Cô Dâu (Xuân Ly)</span>
+                  <span>Cô Dâu (Kim Oanh)</span>
                 </span>
                 <span className="text-[10px] px-2 py-0.5 rounded-full bg-rose-100 text-rose-700">3:4</span>
               </div>
@@ -720,7 +720,7 @@ export default function MediaStudioPage() {
 
                 <button
                   type="button"
-                  onClick={() => setPreviewModalImg({ src: brideAvatar, title: "Ảnh Cô Dâu Xuân Ly" })}
+                  onClick={() => setPreviewModalImg({ src: brideAvatar, title: "Ảnh Cô Dâu Kim Oanh" })}
                   className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 hover:bg-black/80 text-white opacity-0 group-hover:opacity-100 transition shadow-xs cursor-pointer"
                   title="Xem to ảnh"
                 >
@@ -1062,7 +1062,7 @@ export default function MediaStudioPage() {
 
                 <button
                   type="button"
-                  onClick={() => setPreviewModalImg({ src: qrCodeNhaTrai, title: "Mã QR Nhà Trai (Chú rể Việt Hùng)" })}
+                  onClick={() => setPreviewModalImg({ src: qrCodeNhaTrai, title: "Mã QR Nhà Trai (Chú rể Trọng Phú)" })}
                   className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 hover:bg-black/80 text-white opacity-0 group-hover:opacity-100 transition shadow-xs cursor-pointer"
                   title="Xem to mã QR"
                 >
@@ -1077,7 +1077,7 @@ export default function MediaStudioPage() {
                 </div>
 
                 <div>
-                  <h3 className="font-bold text-gray-800 text-base">Tài Khoản Chú Rể Việt Hùng</h3>
+                  <h3 className="font-bold text-gray-800 text-base">Tài Khoản Chú Rể Trọng Phú</h3>
                   <p className="text-xs text-gray-500 mt-1 leading-relaxed">
                     Khách mời chọn mừng phía Nhà Trai sẽ quét mã này để gửi tiền mừng trực tiếp.
                   </p>
@@ -1131,7 +1131,7 @@ export default function MediaStudioPage() {
 
                 <button
                   type="button"
-                  onClick={() => setPreviewModalImg({ src: qrCodeNhaGai, title: "Mã QR Nhà Gái (Cô dâu Xuân Ly)" })}
+                  onClick={() => setPreviewModalImg({ src: qrCodeNhaGai, title: "Mã QR Nhà Gái (Cô dâu Kim Oanh)" })}
                   className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 hover:bg-black/80 text-white opacity-0 group-hover:opacity-100 transition shadow-xs cursor-pointer"
                   title="Xem to mã QR"
                 >
@@ -1146,7 +1146,7 @@ export default function MediaStudioPage() {
                 </div>
 
                 <div>
-                  <h3 className="font-bold text-gray-800 text-base">Tài Khoản Cô Dâu Xuân Ly</h3>
+                  <h3 className="font-bold text-gray-800 text-base">Tài Khoản Cô Dâu Kim Oanh</h3>
                   <p className="text-xs text-gray-500 mt-1 leading-relaxed">
                     Khách mời chọn mừng phía Nhà Gái sẽ quét mã này để gửi tiền mừng trực tiếp.
                   </p>

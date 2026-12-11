@@ -59,7 +59,7 @@ export default function NhaGaiPage() {
       : "05 . 12 . 2026");
 
   const primaryAddress =
-    tiecVuQuy?.address || commonData.bride?.address || "1003 Lê Thanh, Phường Cam Đường, Tỉnh Lào Cai";
+    tiecVuQuy?.address || commonData.bride?.address || "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội";
   const googleMapsDirectionUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
     primaryAddress
   )}`;

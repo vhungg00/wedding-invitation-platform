@@ -29,7 +29,7 @@ export function exportGuestsToExcel(guests: GuestItem[]) {
 
   // Dữ liệu dạng AOA (Array of Arrays)
   const aoaData: (string | number)[][] = [
-    ["HÔN LỄ VIỆT HÙNG & XUÂN LY - 06.12.2026"],
+    ["HÔN LỄ TRỌNG PHÚ & KIM OANH"],
     ["DANH SÁCH KHÁCH MỜI, ĐIỀU PHỐI GỬI THIỆP & XẾP BÀN TIỆC (QUY CHUẨN NGỒI 8)"],
     [
       `Ngày xuất: ${new Date().toLocaleDateString("vi-VN")} | Tổng khách: ${totalGuests} | Đã gửi thiệp: ${sentCount}/${totalGuests} | Xác nhận đi: ${totalAttending} người | Dự toán cỗ (ngồi 8): ${mainTables} mâm chính + ${backupTables} dự phòng = ${totalTables} mâm | Tổng mừng: ${totalGiftAmount.toLocaleString("vi-VN")} đ`,
@@ -116,7 +116,7 @@ export function exportGuestsToExcel(guests: GuestItem[]) {
 
   // Xuất file .xlsx
   const dateStr = new Date().toISOString().split("T")[0];
-  XLSX.writeFile(wb, `Danh_Sach_Khach_Moi_VietHung_XuanLy_${dateStr}.xlsx`);
+  XLSX.writeFile(wb, `Danh_Sach_Khach_Moi_TrongPhu_KimOanh_${dateStr}.xlsx`);
 }
 
 /**
@@ -136,7 +136,7 @@ export function exportGiftsToExcel(gifts: GiftItem[]) {
   const pendingCount = gifts.filter((g) => g.status === "PENDING").length;
 
   const aoaData: (string | number)[][] = [
-    ["HÔN LỄ VIỆT HÙNG & XUÂN LY - 06.12.2026"],
+    ["HÔN LỄ TRỌNG PHÚ & KIM OANH"],
     ["SỔ MỪNG CƯỚI & THEO DÕI QUÀ MỪNG TOÀN DIỆN"],
     [
       `Ngày xuất: ${new Date().toLocaleDateString("vi-VN")} | Tổng tiền đã nhận: ${totalAmount.toLocaleString("vi-VN")} đ (${receivedCount} lượt) | Nhà Trai: ${nhaTraiAmount.toLocaleString("vi-VN")} đ | Nhà Gái: ${nhaGaiAmount.toLocaleString("vi-VN")} đ | Chờ đối soát: ${pendingCount}`,
@@ -193,7 +193,7 @@ export function exportGiftsToExcel(gifts: GiftItem[]) {
   XLSX.utils.book_append_sheet(wb, ws, "Sổ Mừng Cưới");
 
   const dateStr = new Date().toISOString().split("T")[0];
-  XLSX.writeFile(wb, `So_Mung_Cuoi_VietHung_XuanLy_${dateStr}.xlsx`);
+  XLSX.writeFile(wb, `So_Mung_Cuoi_TrongPhu_KimOanh_${dateStr}.xlsx`);
 }
 
 /**
@@ -221,7 +221,7 @@ export function exportRsvpsToExcel(rsvps: RsvpItem[]) {
   const totalTables = mainTables + backupTables;
 
   const aoaData: (string | number)[][] = [
-    ["HÔN LỄ VIỆT HÙNG & XUÂN LY - 06.12.2026"],
+    ["HÔN LỄ TRỌNG PHÚ & KIM OANH"],
     ["DANH SÁCH PHẢN HỒI THAM DỰ (RSVP) & DỰ TOÁN CỖ TIỆC (QUY CHUẨN NGỒI 8)"],
     [
       `Ngày xuất: ${new Date().toLocaleDateString("vi-VN")} | Tổng phản hồi: ${totalResponses} | Xác nhận đi: ${attendingResponses} phản hồi (${totalGuestsAttending} người) | Không đến: ${declinedResponses} | Nhà Trai: ${nhaTraiGuests} người | Nhà Gái: ${nhaGaiGuests} người | Dự toán cỗ bàn 8: ${mainTables} mâm chính + ${backupTables} dự phòng = ${totalTables} mâm`,
@@ -275,5 +275,5 @@ export function exportRsvpsToExcel(rsvps: RsvpItem[]) {
   XLSX.utils.book_append_sheet(wb, ws, "Khách Tham Dự (RSVP)");
 
   const dateStr = new Date().toISOString().split("T")[0];
-  XLSX.writeFile(wb, `Danh_Sach_Khach_Tham_Du_RSVP_VietHung_XuanLy_${dateStr}.xlsx`);
+  XLSX.writeFile(wb, `Danh_Sach_Khach_Tham_Du_RSVP_TrongPhu_KimOanh_${dateStr}.xlsx`);
 }

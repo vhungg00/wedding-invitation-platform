@@ -12,11 +12,11 @@ export const getInvitationMessage = (
     ? "Thứ Bảy, ngày 05.12.2026 (10h30)"
     : "Chủ Nhật, ngày 06.12.2026 (10h00)";
   const eventName = isNhaGai ? "Lễ Vu Quy" : "Lễ Thành Hôn";
-  const brideName = customBrideName || (isNhaGai ? "Xuân Ly" : "Khánh Ly");
+  const brideName = customBrideName || "Kim Oanh";
 
   return `Thân gửi ${guest.name},
 
-Hôn lễ của Việt Hùng & ${brideName} (${eventName}) sẽ chính thức diễn ra vào ${weddingDate}.
+Hôn lễ của Trọng Phú & ${brideName} (${eventName}) sẽ chính thức diễn ra vào ${weddingDate}.
 
 Sự hiện diện của ${guest.name} là niềm vinh hạnh to lớn và trọn vẹn nhất cho ngày vui của hai đứa và gia đình chúng mình.
 
@@ -25,7 +25,7 @@ Chúng mình trân trọng gửi thiệp mời trực tiếp tới ${guest.name}
 
 Rất mong được đón tiếp ${guest.name} cùng chung vui!
 Thân ái,
-Việt Hùng & ${brideName} ❤️`;
+Trọng Phú & ${brideName} ❤️`;
 };
 
 export const sendZaloOneClick = async (

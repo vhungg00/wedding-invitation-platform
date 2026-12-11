@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import weddingData from "@/data/wedding-data.json";
 
-const defaultSiteUrl = "https://damcuoihungly.vercel.app";
+const defaultSiteUrl = "https://damcuoiphuoanh.vercel.app";
 const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL
   ? process.env.NEXT_PUBLIC_SITE_URL
   : process.env.VERCEL_PROJECT_PRODUCTION_URL
@@ -13,7 +13,7 @@ const siteUrl = rawSiteUrl.replace(/\/$/, "");
 
 const ogImageAbsolute = weddingData.ogImageUrl?.startsWith("http")
   ? weddingData.ogImageUrl
-  : `${siteUrl}${weddingData.ogImageUrl || "/og-image.jpg"}?v=5`;
+  : `${siteUrl}${weddingData.ogImageUrl || "/og-image.jpg"}?v=1`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     url: `${siteUrl}/nha-gai`,
     title: weddingData.nhaGai.title,
     description: weddingData.nhaGai.description,
-    siteName: "Thiệp Cưới Việt Hùng & Xuân Ly - Nhà Gái",
+    siteName: "Thiệp Cưới Trọng Phú & Kim Oanh - Nhà Gái",
     images: [
       {
         url: ogImageAbsolute,

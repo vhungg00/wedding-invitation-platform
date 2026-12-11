@@ -1,23 +1,23 @@
 {
-  "title": "Thiệp Cưới Việt Hùng & Xuân Ly",
-  "description": "Thư mời tiệc cưới Việt Hùng & Xuân Ly - 06.12.2026",
+  "title": "Thiệp Cưới Trọng Phú & Kim Oanh",
+  "description": "Thư mời tiệc cưới Trọng Phú & Kim Oanh",
   "faviconUrl": "/favicons/favicon-32x32.png",
   "ogImageUrl": "/og-image.jpg",
   "groom": {
-    "name": "Việt Hùng",
-    "shortName": "Việt Hùng",
-    "avatar": "https://res.cloudinary.com/hungf/image/upload/v1794201116/wedding_invitation/groomAvatar/gd6ioso1ivzfatfg3zz0.jpg",
-    "fatherName": "ÔNG TẠ VĂN VƯỢNG",
-    "motherName": "BÀ ĐẶNG THỊ XUÂN",
-    "address": "Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai"
+    "name": "Trọng Phú",
+    "shortName": "Trọng Phú",
+    "avatar": "/chu-re.jpg",
+    "fatherName": "Đang cập nhật",
+    "motherName": "Đang cập nhật",
+    "address": "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội"
   },
   "bride": {
-    "name": "Xuân Ly",
-    "shortName": "Xuân Ly",
-    "avatar": "https://res.cloudinary.com/hungf/image/upload/v1794201114/wedding_invitation/brideAvatar/p6h09cvesbuymlvkavth.jpg",
-    "fatherName": "ÔNG NGUYỄN VĂN HƯNG",
-    "motherName": "BÀ PHẠM THỊ KHUYÊN",
-    "address": "1003 Lê Thanh, Phường Cam Đường,Tỉnh Lào Cai"
+    "name": "Kim Oanh",
+    "shortName": "Kim Oanh",
+    "avatar": "/co-dau.jpg",
+    "fatherName": "Đang cập nhật",
+    "motherName": "Đang cập nhật",
+    "address": "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội"
   },
   "quotes": {
     "line1": "Hôn nhân là chuyện cả đời",
@@ -25,15 +25,15 @@
   },
   "invitationImages": [
     {
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794200573/wedding_invitation/invitation_images/wcxpw7ufrwgew1katxu0.jpg",
+      "url": "/album/anh-cuoi.jpg",
       "alt": "thu-moi-1"
     },
     {
-      "url": "/uploads/1794200496958-anh-phu.jpg",
+      "url": "/album/anh-phu.jpg",
       "alt": "thu-moi-2"
     },
     {
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794200563/wedding_invitation/invitation_images/zwlg5bxamirsrikc6faq.jpg",
+      "url": "/album/anh-phu-2.jpg",
       "alt": "thu-moi-3"
     }
   ],
@@ -44,57 +44,51 @@
   },
   "album": [
     {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201206/wedding_invitation/album/ht5camxtikyg9h1icnme.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201206/wedding_invitation/album/ht5camxtikyg9h1icnme.jpg",
-      "alt": "Ảnh cưới 8",
+      "src": "/album/anh-chinh.jpg",
+      "url": "/album/anh-chinh.jpg",
+      "alt": "Ảnh cưới 1",
       "aos": "zoom-in"
     },
     {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201240/wedding_invitation/album/qs409plqxrsfghl7sp77.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201240/wedding_invitation/album/qs409plqxrsfghl7sp77.jpg",
+      "src": "/album/anh-cuoi.jpg",
+      "url": "/album/anh-cuoi.jpg",
       "alt": "Ảnh cưới 2",
       "aos": "zoom-in"
     },
     {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201242/wedding_invitation/album/zao2aovkxffp6rp5vq7w.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201242/wedding_invitation/album/zao2aovkxffp6rp5vq7w.jpg",
+      "src": "/album/anh-phu.jpg",
+      "url": "/album/anh-phu.jpg",
       "alt": "Ảnh cưới 3",
       "aos": "fade-up"
     },
     {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201244/wedding_invitation/album/obdvmexfnwthybxcgebz.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201244/wedding_invitation/album/obdvmexfnwthybxcgebz.jpg",
+      "src": "/album/anh-phu-2.jpg",
+      "url": "/album/anh-phu-2.jpg",
       "alt": "Ảnh cưới 4",
       "aos": "zoom-in"
     },
     {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201246/wedding_invitation/album/vlc8yh5dkfhrlbhky4vc.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201246/wedding_invitation/album/vlc8yh5dkfhrlbhky4vc.jpg",
+      "src": "/album/anhphu-3.jpg",
+      "url": "/album/anhphu-3.jpg",
       "alt": "Ảnh cưới 5",
       "aos": "fade-up"
     },
     {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201248/wedding_invitation/album/hudro529z5iztejcerii.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201248/wedding_invitation/album/hudro529z5iztejcerii.jpg",
+      "src": "/album/anhphu-4.jpg",
+      "url": "/album/anhphu-4.jpg",
       "alt": "Ảnh cưới 6",
       "aos": "zoom-in"
     },
     {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201251/wedding_invitation/album/deyjuo0kqapvtajfxtru.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201251/wedding_invitation/album/deyjuo0kqapvtajfxtru.jpg",
+      "src": "/album/anhphu-5.jpg",
+      "url": "/album/anhphu-5.jpg",
       "alt": "Ảnh cưới 7",
       "aos": "fade-up"
     },
     {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201254/wedding_invitation/album/axmnngwgkekane8ycogx.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201254/wedding_invitation/album/axmnngwgkekane8ycogx.jpg",
+      "src": "/album/anhphu-6.jpg",
+      "url": "/album/anhphu-6.jpg",
       "alt": "Ảnh cưới 8",
-      "aos": "zoom-in"
-    },
-    {
-      "src": "https://res.cloudinary.com/hungf/image/upload/v1794201867/wedding_invitation/album/cy2dkn2imzfvozoazfro.jpg",
-      "url": "https://res.cloudinary.com/hungf/image/upload/v1794201867/wedding_invitation/album/cy2dkn2imzfvozoazfro.jpg",
-      "alt": "Ảnh cưới 9",
       "aos": "zoom-in"
     }
   ],
@@ -104,11 +98,11 @@
     "autoPlay": true
   },
   "nhaTrai": {
-    "title": "Lễ Thành Hôn - Thiệp Cưới Việt Hùng & Khánh Ly",
-    "description": "Thư mời tiệc mừng Lễ Thành Hôn Việt Hùng & Khánh Ly - 06.12.2026",
+    "title": "Lễ Thành Hôn - Thiệp Cưới Trọng Phú & Kim Oanh",
+    "description": "Thư mời tiệc mừng Lễ Thành Hôn Trọng Phú & Kim Oanh",
     "bride": {
-      "name": "Khánh Ly",
-      "shortName": "Khánh Ly"
+      "name": "Kim Oanh",
+      "shortName": "Kim Oanh"
     },
     "hero": {
       "title": "THƯ MỜI TIỆC CƯỚI",
@@ -126,27 +120,27 @@
           "month": 12,
           "year": 2026
         },
-        "lunarDate": "Tức Ngày 28 Tháng 10 Năm Bính Ngọ",
+        "lunarDate": "Đang cập nhật",
         "venueName": "Tại gia đình nhà trai",
         "timeRange": "10H00",
-        "address": "Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai",
-        "mapUrl": "https://maps.google.com/maps?q=Thôn+Na+Phả,+Xã+Bản+Lầu,+Lào+Cai&output=embed"
+        "address": "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
+        "mapUrl": "https://maps.google.com/maps?q=Th%C3%B4n+T%C3%A2n+Long,+Qu%E1%BA%A3ng+B%E1%BB%8B,+H%C3%A0+N%E1%BB%99i&output=embed"
       }
     ],
     "donation": {
       "thankYouMessage": "Chân thành cảm ơn quý vị – sự hiện diện của quý vị là niềm vinh hạnh lớn đối với chúng tôi.",
       "bankAccount": {
-        "owner": "Chú rể Việt Hùng",
-        "bankName": "ViettinBank",
-        "accountNumber": "105869255527",
-        "accountName": "TẠ VĂN HÙNG",
+        "owner": "Chú rể Trọng Phú",
+        "bankName": "Đang cập nhật",
+        "accountNumber": "Đang cập nhật",
+        "accountName": "TRỌNG PHÚ",
         "qrCodeUrl": "/qr.jpeg"
       }
     }
   },
   "nhaGai": {
-    "title": "Lễ Vu Quy - Thiệp Cưới Xuân Ly & Việt Hùng",
-    "description": "Thư mời tiệc mừng Lễ Vu Quy Xuân Ly & Việt Hùng - 05.12.2026",
+    "title": "Lễ Vu Quy - Thiệp Cưới Kim Oanh & Trọng Phú",
+    "description": "Thư mời tiệc mừng Lễ Vu Quy Kim Oanh & Trọng Phú",
     "hero": {
       "title": "THƯ MỜI TIỆC CƯỚI",
       "backgroundImage": "/album/anh-chinh.jpg",
@@ -164,20 +158,20 @@
           "month": 12,
           "year": 2026
         },
-        "lunarDate": "Tức Ngày 27 Tháng 10 Năm Bính Ngọ",
+        "lunarDate": "Đang cập nhật",
         "venueName": "Tại gia đình nhà gái",
         "timeRange": "10H30",
-        "address": "1003, Lê Thanh, Nam Cường",
-        "mapUrl": "https://maps.google.com/maps?q=1003+Lê+Thanh,+Nam+Cường,+Lào+Cai&output=embed"
+        "address": "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
+        "mapUrl": "https://maps.google.com/maps?q=T%E1%BB%95+d%C3%A2n+ph%E1%BB%91+%C4%90%E1%BA%A1i+Ph%E1%BA%A9m,+Ph%C6%B0%E1%BB%9Dng+Ch%C6%B0%C6%A1ng+M%E1%BB%B9,+H%C3%A0+N%E1%BB%99i&output=embed"
       }
     ],
     "donation": {
       "thankYouMessage": "Chân thành cảm ơn quý vị – sự hiện diện của quý vị là niềm vinh hạnh lớn đối với chúng tôi.",
       "bankAccount": {
-        "owner": "Cô dâu Xuân Ly",
-        "bankName": "MBBank",
-        "accountNumber": "2625072003",
-        "accountName": "NGUYỄN XUÂN LY",
+        "owner": "Cô dâu Kim Oanh",
+        "bankName": "Đang cập nhật",
+        "accountNumber": "Đang cập nhật",
+        "accountName": "KIM OANH",
         "qrCodeUrl": "/qr.jpeg"
       }
     }
@@ -199,35 +193,42 @@
         "month": 12,
         "year": 2026
       },
-      "lunarDate": "Tức Ngày 28 Tháng 10 Năm Bính Ngọ",
+      "lunarDate": "Đang cập nhật",
       "venueName": "Tại gia đình nhà trai",
-      "address": "Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai",
-      "mapUrl": "https://maps.google.com/maps?q=Thôn+Na+Phả,+Xã+Bản+Lầu,+Lào+Cai&output=embed"
+      "address": "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
+      "mapUrl": "https://maps.google.com/maps?q=Th%C3%B4n+T%C3%A2n+Long,+Qu%E1%BA%A3ng+B%E1%BB%8B,+H%C3%A0+N%E1%BB%99i&output=embed"
     },
     {
       "side": "nha-gai",
       "title": "Lễ vu quy & Tiệc cưới",
-      "time": "10h00",
+      "time": "10h30",
       "dayOfWeek": "Thứ Bảy",
       "solarDate": {
         "day": 5,
         "month": 12,
         "year": 2026
       },
-      "lunarDate": "Tức Ngày 27 Tháng 10 Năm Bính Ngọ",
+      "lunarDate": "Đang cập nhật",
       "venueName": "Tại gia đình nhà gái",
-      "address": "1003, Lê Thanh, Nam Cường",
-      "mapUrl": "https://maps.google.com/maps?q=1003+Lê+Thanh,+Nam+Cường,+Lào+Cai&output=embed"
+      "address": "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
+      "mapUrl": "https://maps.google.com/maps?q=T%E1%BB%95+d%C3%A2n+ph%E1%BB%91+%C4%90%E1%BA%A1i+Ph%E1%BA%A9m,+Ph%C6%B0%E1%BB%9Dng+Ch%C6%B0%C6%A1ng+M%E1%BB%B9,+H%C3%A0+N%E1%BB%99i&output=embed"
     }
   ],
   "donation": {
     "thankYouMessage": "Chân thành cảm ơn quý vị – sự hiện diện của quý vị là niềm vinh hạnh lớn đối với chúng tôi.",
     "bankAccounts": [
       {
-        "owner": "Chú rể Việt Hùng",
-        "bankName": "MB Bank",
+        "owner": "Chú rể Trọng Phú",
+        "bankName": "Đang cập nhật",
         "accountNumber": "Đang cập nhật",
-        "accountName": "TẠ VIỆT HÙNG",
+        "accountName": "TRỌNG PHÚ",
+        "qrCodeUrl": "/qr.jpeg"
+      },
+      {
+        "owner": "Cô dâu Kim Oanh",
+        "bankName": "Đang cập nhật",
+        "accountNumber": "Đang cập nhật",
+        "accountName": "KIM OANH",
         "qrCodeUrl": "/qr.jpeg"
       }
     ]

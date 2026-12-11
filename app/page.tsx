@@ -42,7 +42,7 @@ export default function Home() {
 
   // Events for Nhà Trai
   const nhaTraiData = weddingData.nhaTrai;
-  const brideName = nhaTraiData?.bride?.name || "Khánh Ly";
+  const brideName = nhaTraiData?.bride?.name || "Kim Oanh";
   const brideShortName = nhaTraiData?.bride?.shortName || brideName;
   const leThanhHon = nhaTraiData?.events?.[0] || weddingData.events?.[0];
   const tiecMung = nhaTraiData?.events?.[1];
@@ -60,7 +60,7 @@ export default function Home() {
       : weddingData.hero.dateFormatted);
 
   const primaryAddress =
-    leThanhHon?.address || weddingData.groom?.address || "Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai";
+    leThanhHon?.address || weddingData.groom?.address || "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội";
   const googleMapsDirectionUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
     primaryAddress
   )}`;

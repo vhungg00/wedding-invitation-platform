@@ -54,7 +54,7 @@ const FALLBACK_WISHES: WishItem[] = [
     id: "tv-fallback-2",
     name: "Hội bạn thân",
     relationship: "Bạn chung",
-    content: "Chúc Việt Hùng & Xuân Ly mãi hạnh phúc, sớm đón thiên thần nhỏ nhé! 💖",
+    content: "Chúc Trọng Phú & Kim Oanh mãi hạnh phúc, sớm đón thiên thần nhỏ nhé! 💖",
     hearts: 68,
     createdAt: new Date().toISOString(),
   },
@@ -203,14 +203,14 @@ export default function TvSlideshowPage() {
 
   const isNhaGai = side === "nha-gai";
   const eventTitle = isNhaGai ? "LỄ VU QUY" : "LỄ THÀNH HÔN";
-  const coupleDisplay = isNhaGai ? "Xuân Ly  &  Việt Hùng" : "Việt Hùng  &  Khánh Ly";
+  const coupleDisplay = isNhaGai ? "Kim Oanh  &  Trọng Phú" : "Trọng Phú  &  Kim Oanh";
   const dateDisplay = isNhaGai ? "THỨ BẢY • 05 . 12 . 2026" : "CHỦ NHẬT • 06 . 12 . 2026";
   const lunarDisplay = isNhaGai
     ? "Tức ngày 27 tháng 10 năm Bính Ngọ"
     : "Tức ngày 28 tháng 10 năm Bính Ngọ";
 
   const origin =
-    typeof window !== "undefined" ? window.location.origin : "https://damcuoihungly.vercel.app";
+    typeof window !== "undefined" ? window.location.origin : "https://damcuoiphuoanh.vercel.app";
   const qrTargetUrl = isNhaGai ? `${origin}/nha-gai` : origin;
 
   return (

@@ -38,7 +38,7 @@ const FALLBACK_WISHES: WishItem[] = [
     id: "fallback-2",
     name: "Hội bạn thân",
     relationship: "Bạn chung",
-    content: "Chúc Việt Hùng & Xuân Ly mãi hạnh phúc, sớm đón thiên thần nhỏ nhé! 💖",
+    content: "Chúc Trọng Phú & Kim Oanh mãi hạnh phúc, sớm đón thiên thần nhỏ nhé! 💖",
     hearts: 6,
     side: "both",
     createdAt: new Date().toISOString(),

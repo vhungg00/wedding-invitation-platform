@@ -89,7 +89,7 @@ const extractFormData = (d: any): WeddingFormData => {
     traiSolarYear: ntEvent?.solarDate?.year ?? 2026,
     traiLunarDate: ntEvent?.lunarDate || "Tức Ngày 28 Tháng 10 Năm Bính Ngọ",
     traiVenueName: ntEvent?.venueName || "Tại gia đình nhà trai",
-    traiAddress: ntEvent?.address || d.groom?.address || "Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai",
+    traiAddress: ntEvent?.address || d.groom?.address || "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
     traiMapUrl: ntEvent?.mapUrl || "",
 
     gaiTitle: ngEvent?.title || "LỄ VU QUY & TIỆC CƯỚI",
@@ -100,27 +100,27 @@ const extractFormData = (d: any): WeddingFormData => {
     gaiSolarYear: ngEvent?.solarDate?.year ?? 2026,
     gaiLunarDate: ngEvent?.lunarDate || "Tức Ngày 27 Tháng 10 Năm Bính Ngọ",
     gaiVenueName: ngEvent?.venueName || "Tại gia đình nhà gái",
-    gaiAddress: ngEvent?.address || d.bride?.address || "1003, Lê Thanh, Nam Cường",
+    gaiAddress: ngEvent?.address || d.bride?.address || "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
     gaiMapUrl: ngEvent?.mapUrl || "",
 
-    groomName: d.groom?.name || "Việt Hùng",
-    groomFatherName: d.groom?.fatherName || "ÔNG TẠ VĂN VƯỢNG",
-    groomMotherName: d.groom?.motherName || "BÀ ĐẶNG THỊ XUÂN",
-    groomAddress: d.groom?.address || "Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai",
+    groomName: d.groom?.name || "Trọng Phú",
+    groomFatherName: d.groom?.fatherName || "Đang cập nhật",
+    groomMotherName: d.groom?.motherName || "Đang cập nhật",
+    groomAddress: d.groom?.address || "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
 
-    brideName: d.bride?.name || "Xuân Ly",
-    brideNhaTraiName: d.nhaTrai?.bride?.name || "Khánh Ly",
-    brideFatherName: d.bride?.fatherName || "ÔNG NGUYỄN VĂN HƯNG",
-    brideMotherName: d.bride?.motherName || "BÀ PHẠM THỊ KHUYÊN",
-    brideAddress: d.bride?.address || "1003, Lê Thanh, Nam Cường",
+    brideName: d.bride?.name || "Kim Oanh",
+    brideNhaTraiName: d.nhaTrai?.bride?.name || "Kim Oanh",
+    brideFatherName: d.bride?.fatherName || "Đang cập nhật",
+    brideMotherName: d.bride?.motherName || "Đang cập nhật",
+    brideAddress: d.bride?.address || "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
 
-    traiBankName: traiBank?.bankName || "MB Bank",
+    traiBankName: traiBank?.bankName || "Đang cập nhật",
     traiAccountNo: traiBank?.accountNumber || "",
-    traiAccountName: traiBank?.accountName || "TẠ VIỆT HÙNG",
+    traiAccountName: traiBank?.accountName || "TRỌNG PHÚ",
 
-    gaiBankName: gaiBank?.bankName || "MB Bank",
+    gaiBankName: gaiBank?.bankName || "Đang cập nhật",
     gaiAccountNo: gaiBank?.accountNumber || "",
-    gaiAccountName: gaiBank?.accountName || "NGUYỄN XUÂN LY",
+    gaiAccountName: gaiBank?.accountName || "KIM OANH",
 
     quoteLine1: d.quotes?.line1 || "Hôn nhân là chuyện cả đời",
     quoteLine2: d.quotes?.line2 || "Yêu người vừa ý, cưới người mình thương",
@@ -673,7 +673,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.traiAddress}
                   onChange={(e) => handleChange("traiAddress", e.target.value)}
                   className="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 outline-hidden transition"
-                  placeholder="VD: Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai"
+                  placeholder="VD: Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội"
                 />
               </div>
             </div>
@@ -838,7 +838,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.gaiAddress}
                   onChange={(e) => handleChange("gaiAddress", e.target.value)}
                   className="w-full pl-9 pr-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-amber-400 focus:ring-2 focus:ring-amber-100 text-xs text-gray-800 outline-hidden transition"
-                  placeholder="VD: 1003, Lê Thanh, Nam Cường"
+                  placeholder="VD: Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội"
                 />
               </div>
             </div>
@@ -892,7 +892,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.groomName}
                   onChange={(e) => handleChange("groomName", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-blue-400 focus:ring-2 focus:ring-blue-100 text-xs text-gray-800 font-semibold outline-hidden transition"
-                  placeholder="VD: Việt Hùng"
+                  placeholder="VD: Trọng Phú"
                 />
               </div>
 
@@ -905,7 +905,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.groomFatherName}
                   onChange={(e) => handleChange("groomFatherName", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-blue-400 focus:ring-2 focus:ring-blue-100 text-xs text-gray-800 outline-hidden transition"
-                  placeholder="VD: ÔNG TẠ VĂN VƯỢNG"
+                  placeholder="VD: ÔNG NGUYỄN VĂN A"
                 />
               </div>
 
@@ -918,7 +918,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.groomMotherName}
                   onChange={(e) => handleChange("groomMotherName", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-blue-400 focus:ring-2 focus:ring-blue-100 text-xs text-gray-800 outline-hidden transition"
-                  placeholder="VD: BÀ ĐẶNG THỊ XUÂN"
+                  placeholder="VD: BÀ NGUYỄN THỊ B"
                 />
               </div>
 
@@ -931,7 +931,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.groomAddress}
                   onChange={(e) => handleChange("groomAddress", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-blue-400 focus:ring-2 focus:ring-blue-100 text-xs text-gray-800 outline-hidden transition"
-                  placeholder="VD: Thôn Na Phả, Xã Bản Lầu, Tỉnh Lào Cai"
+                  placeholder="VD: Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội"
                 />
               </div>
             </div>
@@ -953,7 +953,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.brideName}
                   onChange={(e) => handleChange("brideName", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 font-semibold outline-hidden transition"
-                  placeholder="VD: Xuân Ly"
+                  placeholder="VD: Kim Oanh"
                 />
               </div>
 
@@ -963,7 +963,7 @@ export default function WeddingInfoAdminPage() {
                     Tên Cô Dâu hiển thị bên Nhà Trai
                   </label>
                   <span className="text-[10px] text-amber-700 bg-amber-100/70 border border-amber-200 px-2 py-0.5 rounded-md font-semibold">
-                    Hiện tại: Khánh Ly
+                    Hiện tại: Kim Oanh
                   </span>
                 </div>
                 <input
@@ -971,7 +971,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.brideNhaTraiName}
                   onChange={(e) => handleChange("brideNhaTraiName", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 font-semibold outline-hidden transition"
-                  placeholder="VD: Khánh Ly"
+                  placeholder="VD: Kim Oanh"
                 />
                 <p className="text-[11px] text-gray-500 mt-1">
                   💡 Thiệp Nhà Trai sẽ hiển thị tên này. Thiệp Nhà Gái sẽ hiển thị theo &quot;Họ tên Cô Dâu&quot; ở trên.
@@ -987,7 +987,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.brideFatherName}
                   onChange={(e) => handleChange("brideFatherName", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 outline-hidden transition"
-                  placeholder="VD: ÔNG NGUYỄN VĂN HƯNG"
+                  placeholder="VD: ÔNG TRẦN VĂN C"
                 />
               </div>
 
@@ -1000,7 +1000,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.brideMotherName}
                   onChange={(e) => handleChange("brideMotherName", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 outline-hidden transition"
-                  placeholder="VD: BÀ PHẠM THỊ KHUYÊN"
+                  placeholder="VD: BÀ PHẠM THỊ D"
                 />
               </div>
 
@@ -1013,7 +1013,7 @@ export default function WeddingInfoAdminPage() {
                   value={formData.brideAddress}
                   onChange={(e) => handleChange("brideAddress", e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 outline-hidden transition"
-                  placeholder="VD: 1003, Lê Thanh, Nam Cường"
+                  placeholder="VD: Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội"
                 />
               </div>
             </div>
