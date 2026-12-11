@@ -202,8 +202,8 @@ function RsvpFormInternal({ defaultSide = "nha-trai" }: RsvpSectionProps) {
                   value={side}
                   onSelect={(val) => setSide(String(val))}
                   options={[
-                    { label: "Nhà Trai (CN, 06.12.2026)", value: "nha-trai" },
-                    { label: "Nhà Gái (T7, 05.12.2026)", value: "nha-gai" },
+                    { label: "Nhà Trai (02 - 03.01.2027)", value: "nha-trai" },
+                    { label: "Nhà Gái (02.01.2027)", value: "nha-gai" },
                   ]}
                 />
               </div>

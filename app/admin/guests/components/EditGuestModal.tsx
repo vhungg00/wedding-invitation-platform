@@ -150,8 +150,8 @@ export default function EditGuestModal({
                 onChange={(e) => setSide(e.target.value)}
                 className="w-full px-3 py-2 rounded-xl border border-gray-300 focus:outline-rose-500 bg-white"
               >
-                <option value="nha-trai">🤵 Nhà Trai (06.12)</option>
-                <option value="nha-gai">👰 Nhà Gái (05.12)</option>
+                <option value="nha-trai">🤵 Nhà Trai (02-03.01)</option>
+                <option value="nha-gai">👰 Nhà Gái (02.01)</option>
               </select>
             </div>
           </div>

@@ -1,6 +1,6 @@
 {
   "title": "Thiệp Cưới Trọng Phú & Kim Oanh",
-  "description": "Thư mời tiệc cưới Trọng Phú & Kim Oanh",
+  "description": "Thư mời tiệc cưới Trọng Phú & Kim Oanh - 03.01.2027",
   "faviconUrl": "/favicons/favicon-32x32.png",
   "ogImageUrl": "/og-image.jpg",
   "groom": {
@@ -38,9 +38,9 @@
     }
   ],
   "calendar": {
-    "month": 12,
-    "year": 2026,
-    "weddingDay": 6
+    "month": 1,
+    "year": 2027,
+    "weddingDay": 3
   },
   "album": [
     {
@@ -99,30 +99,46 @@
   },
   "nhaTrai": {
     "title": "Lễ Thành Hôn - Thiệp Cưới Trọng Phú & Kim Oanh",
-    "description": "Thư mời tiệc mừng Lễ Thành Hôn Trọng Phú & Kim Oanh",
+    "description": "Thư mời tiệc mừng Lễ Thành Hôn Trọng Phú & Kim Oanh - 03.01.2027",
     "bride": {
       "name": "Kim Oanh",
       "shortName": "Kim Oanh"
     },
     "hero": {
       "title": "THƯ MỜI TIỆC CƯỚI",
-      "weddingDateText": "CHỦ NHẬT - 10H00",
-      "dateFormatted": "06 . 12 . 2026"
+      "weddingDateText": "CHỦ NHẬT - 15H00",
+      "dateFormatted": "03 . 01 . 2027"
     },
     "events": [
       {
-        "title": "LỄ THÀNH HÔN & TIỆC CƯỚI",
+        "title": "LỄ THÀNH HÔN",
         "subtitle": "Tại gia đình nhà trai",
-        "time": "10h00",
+        "time": "15h00",
         "dayOfWeek": "Chủ Nhật",
         "solarDate": {
-          "day": 6,
-          "month": 12,
-          "year": 2026
+          "day": 3,
+          "month": 1,
+          "year": 2027
         },
-        "lunarDate": "Đang cập nhật",
+        "lunarDate": "Tức Ngày 26 Tháng 11 Năm Bính Ngọ",
         "venueName": "Tại gia đình nhà trai",
-        "timeRange": "10H00",
+        "timeRange": "15H00",
+        "address": "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
+        "mapUrl": "https://maps.google.com/maps?q=Th%C3%B4n+T%C3%A2n+Long,+Qu%E1%BA%A3ng+B%E1%BB%8B,+H%C3%A0+N%E1%BB%99i&output=embed"
+      },
+      {
+        "title": "TIỆC MỪNG & BỮA CƠM THÂN MẬT",
+        "subtitle": "Giờ ăn cỗ tại gia đình nhà trai",
+        "time": "16h00",
+        "dayOfWeek": "Thứ Bảy",
+        "solarDate": {
+          "day": 2,
+          "month": 1,
+          "year": 2027
+        },
+        "lunarDate": "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
+        "venueName": "Tại gia đình nhà trai",
+        "timeRange": "16H00",
         "address": "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
         "mapUrl": "https://maps.google.com/maps?q=Th%C3%B4n+T%C3%A2n+Long,+Qu%E1%BA%A3ng+B%E1%BB%8B,+H%C3%A0+N%E1%BB%99i&output=embed"
       }
@@ -140,27 +156,27 @@
   },
   "nhaGai": {
     "title": "Lễ Vu Quy - Thiệp Cưới Kim Oanh & Trọng Phú",
-    "description": "Thư mời tiệc mừng Lễ Vu Quy Kim Oanh & Trọng Phú",
+    "description": "Thư mời tiệc mừng Lễ Vu Quy Kim Oanh & Trọng Phú - 02.01.2027",
     "hero": {
       "title": "THƯ MỜI TIỆC CƯỚI",
       "backgroundImage": "/album/anh-chinh.jpg",
-      "weddingDateText": "THỨ BẢY - 10H30",
-      "dateFormatted": "05 . 12 . 2026"
+      "weddingDateText": "THỨ BẢY - 16H00",
+      "dateFormatted": "02 . 01 . 2027"
     },
     "events": [
       {
         "title": "LỄ VU QUY & TIỆC CƯỚI",
         "subtitle": "Tại gia đình nhà gái",
-        "time": "10h30",
+        "time": "16h00",
         "dayOfWeek": "Thứ Bảy",
         "solarDate": {
-          "day": 5,
-          "month": 12,
-          "year": 2026
+          "day": 2,
+          "month": 1,
+          "year": 2027
         },
-        "lunarDate": "Đang cập nhật",
+        "lunarDate": "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
         "venueName": "Tại gia đình nhà gái",
-        "timeRange": "10H30",
+        "timeRange": "16H00",
         "address": "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
         "mapUrl": "https://maps.google.com/maps?q=T%E1%BB%95+d%C3%A2n+ph%E1%BB%91+%C4%90%E1%BA%A1i+Ph%E1%BA%A9m,+Ph%C6%B0%E1%BB%9Dng+Ch%C6%B0%C6%A1ng+M%E1%BB%B9,+H%C3%A0+N%E1%BB%99i&output=embed"
       }
@@ -179,36 +195,51 @@
   "hero": {
     "title": "THƯ MỜI TIỆC CƯỚI",
     "backgroundImage": "/tach-nen.jpg",
-    "weddingDateText": "CHỦ NHẬT - 10H00",
-    "dateFormatted": "06 . 12 . 2026"
+    "weddingDateText": "CHỦ NHẬT - 15H00",
+    "dateFormatted": "03 . 01 . 2027"
   },
   "events": [
     {
       "side": "nha-trai",
-      "title": "Lễ thành hôn & Tiệc cưới",
-      "time": "10h00",
+      "title": "Lễ Thành Hôn",
+      "time": "15h00",
       "dayOfWeek": "Chủ Nhật",
       "solarDate": {
-        "day": 6,
-        "month": 12,
-        "year": 2026
+        "day": 3,
+        "month": 1,
+        "year": 2027
       },
-      "lunarDate": "Đang cập nhật",
+      "lunarDate": "Tức Ngày 26 Tháng 11 Năm Bính Ngọ",
+      "venueName": "Tại gia đình nhà trai",
+      "address": "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
+      "mapUrl": "https://maps.google.com/maps?q=Th%C3%B4n+T%C3%A2n+Long,+Qu%E1%BA%A3ng+B%E1%BB%8B,+H%C3%A0+N%E1%BB%99i&output=embed"
+    },
+    {
+      "side": "nha-trai-tiec",
+      "title": "Tiệc Mừng & Bữa Cơm Thân Mật",
+      "time": "16h00",
+      "dayOfWeek": "Thứ Bảy",
+      "solarDate": {
+        "day": 2,
+        "month": 1,
+        "year": 2027
+      },
+      "lunarDate": "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
       "venueName": "Tại gia đình nhà trai",
       "address": "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
       "mapUrl": "https://maps.google.com/maps?q=Th%C3%B4n+T%C3%A2n+Long,+Qu%E1%BA%A3ng+B%E1%BB%8B,+H%C3%A0+N%E1%BB%99i&output=embed"
     },
     {
       "side": "nha-gai",
-      "title": "Lễ vu quy & Tiệc cưới",
-      "time": "10h30",
+      "title": "Lễ Vu Quy & Tiệc Cưới",
+      "time": "16h00",
       "dayOfWeek": "Thứ Bảy",
       "solarDate": {
-        "day": 5,
-        "month": 12,
-        "year": 2026
+        "day": 2,
+        "month": 1,
+        "year": 2027
       },
-      "lunarDate": "Đang cập nhật",
+      "lunarDate": "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
       "venueName": "Tại gia đình nhà gái",
       "address": "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
       "mapUrl": "https://maps.google.com/maps?q=T%E1%BB%95+d%C3%A2n+ph%E1%BB%91+%C4%90%E1%BA%A1i+Ph%E1%BA%A9m,+Ph%C6%B0%E1%BB%9Dng+Ch%C6%B0%C6%A1ng+M%E1%BB%B9,+H%C3%A0+N%E1%BB%99i&output=embed"

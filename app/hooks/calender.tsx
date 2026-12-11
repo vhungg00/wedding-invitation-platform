@@ -7,13 +7,15 @@ interface CalendarProps {
   month?: number;
   year?: number;
   weddingDay?: number;
+  secondaryDay?: number;
 }
 
 const Calendar: React.FC<CalendarProps> = ({
   className = "",
-  month = weddingData.calendar?.month || 12,
-  year = weddingData.calendar?.year || 2026,
-  weddingDay = weddingData.calendar?.weddingDay || 6,
+  month = weddingData.calendar?.month || 1,
+  year = weddingData.calendar?.year || 2027,
+  weddingDay = weddingData.calendar?.weddingDay || 3,
+  secondaryDay,
 }) => {
   const [mounted, setMounted] = useState(false);
 
@@ -62,6 +64,11 @@ const Calendar: React.FC<CalendarProps> = ({
 
   const isCurrentMonth = (date: Date) => date.getMonth() === month - 1;
   const isWeddingDay = (date: Date) => date.getDate() === weddingDay && date.getMonth() === month - 1;
+  const isSecondaryDay = (date: Date) =>
+    secondaryDay !== undefined &&
+    secondaryDay !== weddingDay &&
+    date.getDate() === secondaryDay &&
+    date.getMonth() === month - 1;
   const isToday = (date: Date) => {
     if (!mounted) return false;
     const today = new Date();
@@ -89,17 +96,24 @@ const Calendar: React.FC<CalendarProps> = ({
         {days.map((date, index) => {
           const isCurrentMonthDay = isCurrentMonth(date);
           const isWedding = isWeddingDay(date);
+          const isFeastDay = isSecondaryDay(date);
           const isCurrentDay = isToday(date);
 
           return (
             <div
               key={index}
-              className={`calendar-day ${!isCurrentMonthDay ? "other-month" : ""} ${isWedding ? "wedding-day" : ""} ${isCurrentDay ? "today" : ""}`}
+              className={`calendar-day ${!isCurrentMonthDay ? "other-month" : ""} ${isWedding ? "wedding-day" : ""} ${isFeastDay ? "ring-2 ring-[#C59B5F] bg-[#FDF6EC] text-[#7A1C24] font-bold" : ""} ${isCurrentDay ? "today" : ""}`}
+              title={isWedding ? "Ngày Lễ Thành Hôn" : isFeastDay ? "Ngày Tiệc Mừng / Ăn Cỗ" : undefined}
             >
               <span className="day-number">{date.getDate()}</span>
               {isWedding && (
                 <div className="wedding-indicator">
                   <div className="heart-icon">💕</div>
+                </div>
+              )}
+              {isFeastDay && (
+                <div className="wedding-indicator">
+                  <div className="heart-icon text-xs">🥂</div>
                 </div>
               )}
             </div>

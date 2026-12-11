@@ -190,7 +190,7 @@ export async function generateInvitationCardBlob(
     ctx.fillStyle = "#FFFFFF";
     ctx.font = "600 13px sans-serif";
     ctx.textAlign = "center";
-    ctx.fillText("SAVE THE DATE • 12.2026", photoX + photoW / 2, photoY + photoH - 22);
+    ctx.fillText("SAVE THE DATE • 01.2027", photoX + photoW / 2, photoY + photoH - 22);
     ctx.restore();
   } catch {
     ctx.save();
@@ -294,11 +294,11 @@ export async function generateInvitationCardBlob(
 
   // Thời gian
   const timeText = isNhaGai
-    ? "10h30 • Thứ Bảy, 05.12.2026"
-    : "10h00 • Chủ Nhật, 06.12.2026";
+    ? "16h00 • Thứ Bảy, 02.01.2027"
+    : "15h00 • CN, 03.01.2027";
   const lunarText = isNhaGai
-    ? "(Tức ngày 27 tháng 10 năm Bính Ngọ)"
-    : "(Tức ngày 28 tháng 10 năm Bính Ngọ)";
+    ? "(Tức ngày 25 tháng 11 năm Bính Ngọ)"
+    : "Ăn cỗ: 16h00 T7, 02.01.2027 (25/11 ÂL)";
   const venueTitle = isNhaGai ? "Tại: Gia đình Nhà Gái" : "Tại: Gia đình Nhà Trai";
   const addressText = isNhaGai
     ? "KDC 3, TDP Đại Phẩm, P. Chương Mỹ, Hà Nội"

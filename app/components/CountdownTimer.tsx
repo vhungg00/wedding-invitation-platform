@@ -13,10 +13,10 @@ interface CountdownTimerProps {
 
 export default function CountdownTimer({
   targetDate,
-  year = 2026,
-  month = 12,
-  day = 6,
-  time = "10:00",
+  year = 2027,
+  month = 1,
+  day = 3,
+  time = "15:00",
   title = "Đếm ngược ngày chung đôi",
   subtitle = "SAVE THE DATE",
 }: CountdownTimerProps) {

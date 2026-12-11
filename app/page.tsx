@@ -424,33 +424,85 @@ export default function Home() {
           </div>
         )}
 
-        {/* Ngày cưới - Tiệc mừng (nếu có sự kiện thứ 2) */}
+        {/* Ngày cưới - Tiệc mừng / Giờ ăn cỗ (Luxury Event Card khi tách giờ tổ chức & giờ ăn cỗ) */}
         {tiecMung && (
-          <div data-aos="fade-up" className="text-center px-4 py-4 max-w-2xl mx-auto">
-            <h2 className="text-lg sm:text-2xl font-bold text-[#7A1C24] mb-2">
-              {tiecMung.title}
-            </h2>
-            <p className="text-base sm:text-lg text-[#4A3B2C]">
-              Vào lúc <strong>{tiecMung.time}</strong> |{" "}
-              <span className="uppercase">{tiecMung.dayOfWeek}</span>, ngày{" "}
-              <strong className="text-[#8B1E2F]">
-                {String(tiecMung.solarDate.day).padStart(2, "0")}.
-                {String(tiecMung.solarDate.month).padStart(2, "0")}.
-                {tiecMung.solarDate.year}
-              </strong>
-            </p>
-            <p className="text-sm text-[#6E5D4F] italic mt-1">
-              ({tiecMung.lunarDate})
-            </p>
+          <div
+            data-aos="fade-up"
+            className="px-3 sm:px-6 pb-6 sm:pb-10 max-w-3xl mx-auto"
+          >
+            <div className="relative rounded-3xl bg-gradient-to-b from-[#FFFDF9] to-[#FDF6EC]/85 backdrop-blur-md border border-[#DEC397] shadow-[0_15px_45px_rgba(139,109,63,0.1)] p-6 sm:p-10 text-center overflow-hidden">
+              <div className="absolute inset-2.5 rounded-2xl border border-[#EFE3CE] pointer-events-none" />
+
+              <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border border-[#E6D5B8] text-[#8C6D3F] text-sm sm:text-base font-bold tracking-[0.18em] uppercase mb-3">
+                <Sparkles className="w-4 h-4 text-[#C59B5F]" />
+                <span>Kính Mời Dự Tiệc</span>
+              </div>
+
+              <h2 className="text-xl font-bold tracking-[0.1em] uppercase text-[#7A1C24] mb-1.5">
+                {tiecMung.title}
+              </h2>
+
+              {tiecMung.subtitle && (
+                <p className="text-sm sm:text-base text-[#6E5D4F] italic mb-5">
+                  {tiecMung.subtitle}
+                </p>
+              )}
+
+              <div className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 py-2.5 rounded-full bg-white border border-[#E6D5B8] text-[#3D2E24] font-sans text-sm sm:text-base md:text-lg mb-6">
+                <Clock className="w-4 h-4 text-[#8B1E2F]" />
+                <span className="font-medium">Vào lúc</span>
+                <strong className="text-base sm:text-xl font-extrabold text-[#8B1E2F] tracking-wide">
+                  {tiecMung.time}
+                </strong>
+                <span className="text-[#C59B5F]">•</span>
+                <span className="uppercase font-bold tracking-wider">
+                  {tiecMung.dayOfWeek}
+                </span>
+              </div>
+
+              {/* Luxury Editorial Date Display */}
+              <div className="grid grid-cols-3 items-center max-w-md mx-auto py-4 border-y border-[#E6D5B8]">
+                <div className="text-center">
+                  <span className="block text-sm sm:text-base uppercase tracking-[0.18em] text-[#8B1E2F] font-bold mb-1">
+                    Ngày
+                  </span>
+                  <span className="font-sans text-3xl sm:text-4xl font-extrabold text-[#8B1E2F] leading-none">
+                    {String(tiecMung.solarDate.day).padStart(2, "0")}
+                  </span>
+                </div>
+
+                <div className="border-x border-[#E6D5B8] px-3 text-center">
+                  <span className="block text-sm sm:text-base uppercase tracking-[0.18em] text-[#8C6D3F] font-bold mb-1">
+                    Tháng
+                  </span>
+                  <span className="font-sans text-3xl sm:text-4xl font-extrabold text-[#2C221E] leading-none">
+                    {String(tiecMung.solarDate.month).padStart(2, "0")}
+                  </span>
+                </div>
+
+                <div className="text-center">
+                  <span className="block text-sm sm:text-base uppercase tracking-[0.18em] text-[#8C6D3F] font-bold mb-1">
+                    Năm
+                  </span>
+                  <span className="font-sans text-3xl sm:text-4xl font-extrabold text-[#2C221E] leading-none">
+                    {tiecMung.solarDate.year}
+                  </span>
+                </div>
+              </div>
+
+              <p className="mt-4 text-base sm:text-lg md:text-xl text-[#5C4938] italic">
+                ({tiecMung.lunarDate})
+              </p>
+            </div>
           </div>
         )}
 
         {/* Countdown Timer Section */}
         <CountdownTimer
-          year={leThanhHon?.solarDate?.year || 2026}
-          month={leThanhHon?.solarDate?.month || 12}
-          day={leThanhHon?.solarDate?.day || 6}
-          time={leThanhHon?.time || "10h00"}
+          year={leThanhHon?.solarDate?.year || 2027}
+          month={leThanhHon?.solarDate?.month || 1}
+          day={leThanhHon?.solarDate?.day || 3}
+          time={leThanhHon?.time || "15h00"}
           title="Đếm ngược ngày chung đôi"
           subtitle="SAVE THE DATE"
         />
@@ -459,9 +511,15 @@ export default function Home() {
         <div data-aos="fade-up" className="px-3 sm:px-4 py-4 sm:py-6">
           <Calendar
             className="w-full h-full"
-            month={leThanhHon?.solarDate?.month || 12}
-            year={leThanhHon?.solarDate?.year || 2026}
-            weddingDay={leThanhHon?.solarDate?.day || 6}
+            month={leThanhHon?.solarDate?.month || 1}
+            year={leThanhHon?.solarDate?.year || 2027}
+            weddingDay={leThanhHon?.solarDate?.day || 3}
+            secondaryDay={
+              tiecMung?.solarDate?.month === leThanhHon?.solarDate?.month &&
+              tiecMung?.solarDate?.year === leThanhHon?.solarDate?.year
+                ? tiecMung?.solarDate?.day
+                : undefined
+            }
           />
         </div>
 
@@ -518,7 +576,10 @@ export default function Home() {
                   {tiecMung.title}
                 </p>
                 <p className="text-lg font-semibold text-[#2C221E]">
-                  {tiecMung.time} — {tiecMung.venueName}
+                  {tiecMung.time} ({tiecMung.dayOfWeek},{" "}
+                  {String(tiecMung.solarDate.day).padStart(2, "0")}.
+                  {String(tiecMung.solarDate.month).padStart(2, "0")}.
+                  {tiecMung.solarDate.year}) — {tiecMung.venueName}
                 </p>
                 <p className="text-sm sm:text-base text-[#5C4938]">{tiecMung.address}</p>
               </div>
@@ -587,7 +648,7 @@ export default function Home() {
         {/* Footer */}
         <footer className="text-center py-8 text-xs text-[#8C7A6B] space-y-2 font-sans">
           <p className="tracking-widest uppercase">
-            Hôn lễ của {weddingData.groom.shortName} &amp; {brideShortName} • 2026
+            Hôn lễ của {weddingData.groom.shortName} &amp; {brideShortName} • {leThanhHon?.solarDate?.year || 2027}
           </p>
           <p>
             <a

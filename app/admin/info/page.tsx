@@ -22,7 +22,7 @@ import {
 import defaultWeddingData from "@/data/wedding-data.json";
 
 export interface WeddingFormData {
-  // 1. Nhà Trai (Lễ Thành Hôn)
+  // 1. Nhà Trai (Lễ Thành Hôn + Tiệc Mừng / Giờ Ăn Cỗ)
   traiTitle: string;
   traiTime: string;
   traiDayOfWeek: string;
@@ -33,6 +33,16 @@ export interface WeddingFormData {
   traiVenueName: string;
   traiAddress: string;
   traiMapUrl: string;
+
+  hasTraiFeast: boolean;
+  traiFeastTitle: string;
+  traiFeastSubtitle: string;
+  traiFeastTime: string;
+  traiFeastDayOfWeek: string;
+  traiFeastSolarDay: string | number;
+  traiFeastSolarMonth: string | number;
+  traiFeastSolarYear: string | number;
+  traiFeastLunarDate: string;
 
   // 2. Nhà Gái (Lễ Vu Quy)
   gaiTitle: string;
@@ -76,29 +86,40 @@ export interface WeddingFormData {
 // Trích xuất dữ liệu thô từ API hoặc default JSON thành formData chuẩn
 const extractFormData = (d: any): WeddingFormData => {
   const ntEvent = d.nhaTrai?.events?.[0] || d.events?.[0];
+  const ntFeast = d.nhaTrai?.events?.[1];
   const ngEvent = d.nhaGai?.events?.[0];
   const traiBank = d.nhaTrai?.donation?.bankAccount || d.donation?.bankAccounts?.[0];
   const gaiBank = d.nhaGai?.donation?.bankAccount || d.donation?.bankAccounts?.[1];
 
   return {
-    traiTitle: ntEvent?.title || "LỄ THÀNH HÔN & TIỆC CƯỚI",
-    traiTime: ntEvent?.time || "10h00",
+    traiTitle: ntEvent?.title || "LỄ THÀNH HÔN",
+    traiTime: ntEvent?.time || "15h00",
     traiDayOfWeek: ntEvent?.dayOfWeek || "Chủ Nhật",
-    traiSolarDay: String(ntEvent?.solarDate?.day ?? 6).padStart(2, "0"),
-    traiSolarMonth: String(ntEvent?.solarDate?.month ?? 12).padStart(2, "0"),
-    traiSolarYear: ntEvent?.solarDate?.year ?? 2026,
-    traiLunarDate: ntEvent?.lunarDate || "Tức Ngày 28 Tháng 10 Năm Bính Ngọ",
+    traiSolarDay: String(ntEvent?.solarDate?.day ?? 3).padStart(2, "0"),
+    traiSolarMonth: String(ntEvent?.solarDate?.month ?? 1).padStart(2, "0"),
+    traiSolarYear: ntEvent?.solarDate?.year ?? 2027,
+    traiLunarDate: ntEvent?.lunarDate || "Tức Ngày 26 Tháng 11 Năm Bính Ngọ",
     traiVenueName: ntEvent?.venueName || "Tại gia đình nhà trai",
     traiAddress: ntEvent?.address || d.groom?.address || "Thôn Tân Long, Quảng Bị, Thành Phố Hà Nội",
     traiMapUrl: ntEvent?.mapUrl || "",
 
+    hasTraiFeast: Boolean(ntFeast),
+    traiFeastTitle: ntFeast?.title || "TIỆC MỪNG & BỮA CƠM THÂN MẬT",
+    traiFeastSubtitle: ntFeast?.subtitle || "Giờ ăn cỗ tại gia đình nhà trai",
+    traiFeastTime: ntFeast?.time || "16h00",
+    traiFeastDayOfWeek: ntFeast?.dayOfWeek || "Thứ Bảy",
+    traiFeastSolarDay: String(ntFeast?.solarDate?.day ?? 2).padStart(2, "0"),
+    traiFeastSolarMonth: String(ntFeast?.solarDate?.month ?? 1).padStart(2, "0"),
+    traiFeastSolarYear: ntFeast?.solarDate?.year ?? 2027,
+    traiFeastLunarDate: ntFeast?.lunarDate || "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
+
     gaiTitle: ngEvent?.title || "LỄ VU QUY & TIỆC CƯỚI",
-    gaiTime: ngEvent?.time || "10h00",
+    gaiTime: ngEvent?.time || "16h00",
     gaiDayOfWeek: ngEvent?.dayOfWeek || "Thứ Bảy",
-    gaiSolarDay: String(ngEvent?.solarDate?.day ?? 5).padStart(2, "0"),
-    gaiSolarMonth: String(ngEvent?.solarDate?.month ?? 12).padStart(2, "0"),
-    gaiSolarYear: ngEvent?.solarDate?.year ?? 2026,
-    gaiLunarDate: ngEvent?.lunarDate || "Tức Ngày 27 Tháng 10 Năm Bính Ngọ",
+    gaiSolarDay: String(ngEvent?.solarDate?.day ?? 2).padStart(2, "0"),
+    gaiSolarMonth: String(ngEvent?.solarDate?.month ?? 1).padStart(2, "0"),
+    gaiSolarYear: ngEvent?.solarDate?.year ?? 2027,
+    gaiLunarDate: ngEvent?.lunarDate || "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
     gaiVenueName: ngEvent?.venueName || "Tại gia đình nhà gái",
     gaiAddress: ngEvent?.address || d.bride?.address || "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
     gaiMapUrl: ngEvent?.mapUrl || "",
@@ -220,6 +241,15 @@ export default function WeddingInfoAdminPage() {
         traiVenueName,
         traiAddress,
         traiMapUrl,
+        hasTraiFeast,
+        traiFeastTitle,
+        traiFeastSubtitle,
+        traiFeastTime,
+        traiFeastDayOfWeek,
+        traiFeastSolarDay,
+        traiFeastSolarMonth,
+        traiFeastSolarYear,
+        traiFeastLunarDate,
         gaiTitle,
         gaiTime,
         gaiDayOfWeek,
@@ -297,6 +327,26 @@ export default function WeddingInfoAdminPage() {
               address: traiAddress,
               mapUrl: traiMapUrl,
             },
+            ...(hasTraiFeast
+              ? [
+                  {
+                    title: traiFeastTitle || "TIỆC MỪNG & BỮA CƠM THÂN MẬT",
+                    subtitle: traiFeastSubtitle || "Giờ ăn cỗ tại gia đình nhà trai",
+                    time: traiFeastTime,
+                    dayOfWeek: traiFeastDayOfWeek,
+                    solarDate: {
+                      day: Number(traiFeastSolarDay),
+                      month: Number(traiFeastSolarMonth),
+                      year: Number(traiFeastSolarYear),
+                    },
+                    lunarDate: traiFeastLunarDate,
+                    venueName: traiVenueName,
+                    timeRange: traiFeastTime.toUpperCase(),
+                    address: traiAddress,
+                    mapUrl: traiMapUrl,
+                  },
+                ]
+              : []),
           ],
           donation: {
             thankYouMessage,
@@ -645,7 +695,7 @@ export default function WeddingInfoAdminPage() {
                 value={formData.traiLunarDate}
                 onChange={(e) => handleChange("traiLunarDate", e.target.value)}
                 className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 outline-hidden transition"
-                placeholder="VD: Tức Ngày 28 Tháng 10 Năm Bính Ngọ"
+                placeholder="VD: Tức Ngày 26 Tháng 11 Năm Bính Ngọ"
               />
             </div>
 
@@ -690,6 +740,133 @@ export default function WeddingInfoAdminPage() {
                 placeholder="https://maps.google.com/maps?q=...&output=embed"
               />
             </div>
+          </div>
+
+          {/* Tách riêng Giờ Ăn Cỗ / Tiệc Mừng Nhà Trai */}
+          <div className="mt-4 pt-5 border-t border-rose-100 space-y-4">
+            <label className="inline-flex items-center gap-2.5 cursor-pointer select-none">
+              <input
+                type="checkbox"
+                checked={formData.hasTraiFeast}
+                onChange={(e) => handleChange("hasTraiFeast", e.target.checked)}
+                className="w-4 h-4 rounded border-gray-300 text-rose-600 focus:ring-rose-400"
+              />
+              <span className="text-xs sm:text-sm font-bold text-rose-800">
+                🍽️ Hiển thị riêng Giờ Ăn Cỗ / Bữa Cơm Thân Mật Nhà Trai (sự kiện thứ 2)
+              </span>
+            </label>
+
+            {formData.hasTraiFeast && (
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-4 rounded-2xl bg-rose-50/40 border border-rose-100">
+                <div className="md:col-span-2 lg:col-span-1">
+                  <label className="block text-xs font-bold text-gray-700 mb-1">
+                    Tiêu đề tiệc mừng / ăn cỗ
+                  </label>
+                  <input
+                    type="text"
+                    value={formData.traiFeastTitle}
+                    onChange={(e) => handleChange("traiFeastTitle", e.target.value)}
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 bg-white outline-hidden transition"
+                    placeholder="VD: TIỆC MỪNG & BỮA CƠM THÂN MẬT"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-gray-700 mb-1">
+                    Mô tả ngắn
+                  </label>
+                  <input
+                    type="text"
+                    value={formData.traiFeastSubtitle}
+                    onChange={(e) => handleChange("traiFeastSubtitle", e.target.value)}
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 bg-white outline-hidden transition"
+                    placeholder="VD: Giờ ăn cỗ tại gia đình nhà trai"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-gray-700 mb-1">
+                    Giờ ăn cỗ
+                  </label>
+                  <input
+                    type="text"
+                    value={formData.traiFeastTime}
+                    onChange={(e) => handleChange("traiFeastTime", e.target.value)}
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 bg-white outline-hidden transition"
+                    placeholder="VD: 16h00"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-gray-700 mb-1">
+                    Thứ trong tuần
+                  </label>
+                  <input
+                    type="text"
+                    value={formData.traiFeastDayOfWeek}
+                    onChange={(e) => handleChange("traiFeastDayOfWeek", e.target.value)}
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 bg-white outline-hidden transition"
+                    placeholder="VD: Thứ Bảy"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-gray-700 mb-1">
+                    Ngày Ăn Cỗ (Ngày / Tháng / Năm)
+                  </label>
+                  <div className="grid grid-cols-3 gap-2">
+                    <input
+                      type="text"
+                      inputMode="numeric"
+                      maxLength={2}
+                      value={formData.traiFeastSolarDay}
+                      onChange={(e) => handleChange("traiFeastSolarDay", e.target.value.replace(/\D/g, ""))}
+                      onBlur={() => {
+                        const num = Math.min(31, Math.max(1, Number(formData.traiFeastSolarDay) || 2));
+                        handleChange("traiFeastSolarDay", String(num).padStart(2, "0"));
+                      }}
+                      className="w-full px-2.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-center text-gray-800 bg-white font-bold outline-hidden transition"
+                      placeholder="02"
+                    />
+                    <input
+                      type="text"
+                      inputMode="numeric"
+                      maxLength={2}
+                      value={formData.traiFeastSolarMonth}
+                      onChange={(e) => handleChange("traiFeastSolarMonth", e.target.value.replace(/\D/g, ""))}
+                      onBlur={() => {
+                        const num = Math.min(12, Math.max(1, Number(formData.traiFeastSolarMonth) || 1));
+                        handleChange("traiFeastSolarMonth", String(num).padStart(2, "0"));
+                      }}
+                      className="w-full px-2.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-center text-gray-800 bg-white font-bold outline-hidden transition"
+                      placeholder="01"
+                    />
+                    <input
+                      type="number"
+                      min="2024"
+                      max="2030"
+                      value={formData.traiFeastSolarYear}
+                      onChange={(e) => handleChange("traiFeastSolarYear", Number(e.target.value))}
+                      className="w-full px-2.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-center text-gray-800 bg-white font-bold outline-hidden transition"
+                      placeholder="2027"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-gray-700 mb-1">
+                    Ngày Âm Lịch (Ăn cỗ)
+                  </label>
+                  <input
+                    type="text"
+                    value={formData.traiFeastLunarDate}
+                    onChange={(e) => handleChange("traiFeastLunarDate", e.target.value)}
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-rose-400 focus:ring-2 focus:ring-rose-100 text-xs text-gray-800 bg-white outline-hidden transition"
+                    placeholder="VD: Tức Ngày 25 Tháng 11 Năm Bính Ngọ"
+                  />
+                </div>
+              </div>
+            )}
           </div>
         </section>
 
@@ -810,7 +987,7 @@ export default function WeddingInfoAdminPage() {
                 value={formData.gaiLunarDate}
                 onChange={(e) => handleChange("gaiLunarDate", e.target.value)}
                 className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-amber-400 focus:ring-2 focus:ring-amber-100 text-xs text-gray-800 outline-hidden transition"
-                placeholder="VD: Tức Ngày 27 Tháng 10 Năm Bính Ngọ"
+                placeholder="VD: Tức Ngày 25 Tháng 11 Năm Bính Ngọ"
               />
             </div>
 

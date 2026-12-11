@@ -111,7 +111,7 @@ export default function InvitationCardPreviewModal({
               <h3 className="font-bold text-base text-gray-900 flex items-center gap-2">
                 <span>Ảnh Thiệp Mời & Link Cá Nhân Hóa</span>
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-rose-50 text-rose-600 border border-rose-200">
-                  {guest.side === "nha-gai" ? "Nhà Gái • 05.12" : "Nhà Trai • 06.12"}
+                  {guest.side === "nha-gai" ? "Nhà Gái • 02.01" : "Nhà Trai • 02-03.01"}
                 </span>
               </h3>
               <p className="text-xs text-gray-500 mt-0.5">

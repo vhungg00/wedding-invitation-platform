@@ -3,7 +3,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import AOS from "aos";
 import dynamic from "next/dynamic";
-import { MapPin, Navigation, CalendarHeart, Clock } from "lucide-react";
+import { MapPin, Navigation, CalendarHeart, Clock, Sparkles } from "lucide-react";
 import PhotoAlbum from "../components/PhotoAlbum";
 import Calendar from "../hooks/calender";
 
@@ -50,13 +50,13 @@ export default function NhaGaiPage() {
     nhaGaiData?.hero?.weddingDateText ||
     (tiecVuQuy
       ? `${tiecVuQuy.dayOfWeek.toUpperCase()} - ${tiecVuQuy.time}`
-      : "THỨ BẢY - 10H30");
+      : "THỨ BẢY - 16H00");
 
   const formattedDate =
     nhaGaiData?.hero?.dateFormatted ||
     (tiecVuQuy
       ? `${String(tiecVuQuy.solarDate.day).padStart(2, "0")} . ${String(tiecVuQuy.solarDate.month).padStart(2, "0")} . ${tiecVuQuy.solarDate.year}`
-      : "05 . 12 . 2026");
+      : "02 . 01 . 2027");
 
   const primaryAddress =
     tiecVuQuy?.address || commonData.bride?.address || "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội";
@@ -424,33 +424,84 @@ export default function NhaGaiPage() {
           </div>
         )}
 
-        {/* Ngày cưới - Lễ Vu Quy (nếu có sự kiện thứ 2) */}
+        {/* Ngày cưới - Lễ Vu Quy (Luxury Event Card khi có sự kiện thứ 2) */}
         {leVuQuy && (
-          <div data-aos="fade-up" className="text-center px-4 py-4 max-w-2xl mx-auto">
-            <h2 className="text-lg sm:text-2xl font-bold text-[#7A1C24] mb-2">
-              {leVuQuy.title}
-            </h2>
-            <p className="text-base sm:text-lg text-[#4A3B2C]">
-              Vào lúc <strong>{leVuQuy.time}</strong> |{" "}
-              <span className="uppercase">{leVuQuy.dayOfWeek}</span>, ngày{" "}
-              <strong className="text-[#8B1E2F]">
-                {String(leVuQuy.solarDate.day).padStart(2, "0")}.
-                {String(leVuQuy.solarDate.month).padStart(2, "0")}.
-                {leVuQuy.solarDate.year}
-              </strong>
-            </p>
-            <p className="text-sm text-[#6E5D4F] italic mt-1">
-              ({leVuQuy.lunarDate})
-            </p>
+          <div
+            data-aos="fade-up"
+            className="px-3 sm:px-6 pb-6 sm:pb-10 max-w-3xl mx-auto"
+          >
+            <div className="relative rounded-3xl bg-gradient-to-b from-[#FFFDF9] to-[#FDF6EC]/85 backdrop-blur-md border border-[#DEC397] shadow-[0_15px_45px_rgba(139,109,63,0.1)] p-6 sm:p-10 text-center overflow-hidden">
+              <div className="absolute inset-2.5 rounded-2xl border border-[#EFE3CE] pointer-events-none" />
+
+              <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border border-[#E6D5B8] text-[#8C6D3F] text-sm sm:text-base font-bold tracking-[0.18em] uppercase mb-3">
+                <Sparkles className="w-4 h-4 text-[#C59B5F]" />
+                <span>Kính Mời Dự Tiệc</span>
+              </div>
+
+              <h2 className="text-xl font-bold tracking-[0.1em] uppercase text-[#7A1C24] mb-1.5">
+                {leVuQuy.title}
+              </h2>
+
+              {leVuQuy.subtitle && (
+                <p className="text-sm sm:text-base text-[#6E5D4F] italic mb-5">
+                  {leVuQuy.subtitle}
+                </p>
+              )}
+
+              <div className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 py-2.5 rounded-full bg-white border border-[#E6D5B8] text-[#3D2E24] font-sans text-sm sm:text-base md:text-lg mb-6">
+                <Clock className="w-4 h-4 text-[#8B1E2F]" />
+                <span className="font-medium">Vào lúc</span>
+                <strong className="text-base sm:text-xl font-extrabold text-[#8B1E2F] tracking-wide">
+                  {leVuQuy.time}
+                </strong>
+                <span className="text-[#C59B5F]">•</span>
+                <span className="uppercase font-bold tracking-wider">
+                  {leVuQuy.dayOfWeek}
+                </span>
+              </div>
+
+              <div className="grid grid-cols-3 items-center max-w-md mx-auto py-4 border-y border-[#E6D5B8]">
+                <div className="text-center">
+                  <span className="block text-sm sm:text-base uppercase tracking-[0.18em] text-[#8B1E2F] font-bold mb-1">
+                    Ngày
+                  </span>
+                  <span className="font-sans text-3xl sm:text-4xl font-extrabold text-[#8B1E2F] leading-none">
+                    {String(leVuQuy.solarDate.day).padStart(2, "0")}
+                  </span>
+                </div>
+
+                <div className="border-x border-[#E6D5B8] px-3 text-center">
+                  <span className="block text-sm sm:text-base uppercase tracking-[0.18em] text-[#8C6D3F] font-bold mb-1">
+                    Tháng
+                  </span>
+                  <span className="font-sans text-3xl sm:text-4xl font-extrabold text-[#2C221E] leading-none">
+                    {String(leVuQuy.solarDate.month).padStart(2, "0")}
+                  </span>
+                </div>
+
+                <div className="text-center">
+                  <span className="block text-sm sm:text-base uppercase tracking-[0.18em] text-[#8C6D3F] font-bold mb-1">
+                    Năm
+                  </span>
+                  <span className="font-sans text-3xl sm:text-4xl font-extrabold text-[#2C221E] leading-none">
+                    {leVuQuy.solarDate.year}
+                  </span>
+                </div>
+              </div>
+
+              <p className="mt-4 text-base sm:text-lg md:text-xl text-[#5C4938] italic">
+                ({leVuQuy.lunarDate})
+              </p>
+            </div>
           </div>
         )}
 
         {/* Countdown Timer Section */}
         <CountdownTimer
-          year={tiecVuQuy?.solarDate?.year || 2026}
-          month={tiecVuQuy?.solarDate?.month || 12}
-          day={tiecVuQuy?.solarDate?.day || 5}
-          time={tiecVuQuy?.time || "10h30"}
+          year={tiecVuQuy?.solarDate?.year || 2027}
+          month={tiecVuQuy?.solarDate?.month || 1}
+          day={tiecVuQuy?.solarDate?.day || 2}
+          time={tiecVuQuy?.time || "16h00"}
           title="Đếm ngược ngày chung đôi"
           subtitle="SAVE THE DATE"
         />
@@ -459,9 +510,15 @@ export default function NhaGaiPage() {
         <div data-aos="fade-up" className="px-3 sm:px-4 py-4 sm:py-6">
           <Calendar
             className="w-full h-full"
-            month={tiecVuQuy?.solarDate?.month || 12}
-            year={tiecVuQuy?.solarDate?.year || 2026}
-            weddingDay={tiecVuQuy?.solarDate?.day || 5}
+            month={tiecVuQuy?.solarDate?.month || 1}
+            year={tiecVuQuy?.solarDate?.year || 2027}
+            weddingDay={tiecVuQuy?.solarDate?.day || 2}
+            secondaryDay={
+              leVuQuy?.solarDate?.month === tiecVuQuy?.solarDate?.month &&
+              leVuQuy?.solarDate?.year === tiecVuQuy?.solarDate?.year
+                ? leVuQuy?.solarDate?.day
+                : undefined
+            }
           />
         </div>
 
@@ -587,7 +644,7 @@ export default function NhaGaiPage() {
         {/* Footer */}
         <footer className="text-center py-8 text-xs text-[#8C7A6B] space-y-2 font-sans">
           <p className="tracking-widest uppercase">
-            Hôn lễ của {commonData.bride.shortName} &amp; {commonData.groom.shortName} • 2026
+            Hôn lễ của {commonData.bride.shortName} &amp; {commonData.groom.shortName} • {tiecVuQuy?.solarDate?.year || 2027}
           </p>
           <p>
             <a

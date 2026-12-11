@@ -48,7 +48,7 @@ export default function MobilePreviewDrawer({
                 Xem Thiệp: {guest.name}
               </h3>
               <p className="text-[11px] text-gray-500 font-mono">
-                {guest.side === "nha-trai" ? "Nhà Trai (06.12)" : "Nhà Gái (05.12)"}
+                {guest.side === "nha-trai" ? "Nhà Trai (02-03.01)" : "Nhà Gái (02.01)"}
               </p>
             </div>
           </div>

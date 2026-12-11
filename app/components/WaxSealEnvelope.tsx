@@ -13,7 +13,7 @@ interface WaxSealEnvelopeProps {
 function EnvelopeContent({
   groomName = "Trọng Phú",
   brideName = "Kim Oanh",
-  weddingDate = "06 . 12 . 2026",
+  weddingDate = "03 . 01 . 2027",
 }: WaxSealEnvelopeProps) {
   const pathname = usePathname();
   const isNhaGai = pathname?.startsWith("/nha-gai");

@@ -204,10 +204,12 @@ export default function TvSlideshowPage() {
   const isNhaGai = side === "nha-gai";
   const eventTitle = isNhaGai ? "LỄ VU QUY" : "LỄ THÀNH HÔN";
   const coupleDisplay = isNhaGai ? "Kim Oanh  &  Trọng Phú" : "Trọng Phú  &  Kim Oanh";
-  const dateDisplay = isNhaGai ? "THỨ BẢY • 05 . 12 . 2026" : "CHỦ NHẬT • 06 . 12 . 2026";
+  const dateDisplay = isNhaGai
+    ? "THỨ BẢY • 02 . 01 . 2027 (16H00)"
+    : "CHỦ NHẬT • 03 . 01 . 2027 (15H00) | ĂN CỖ: T7 02.01 (16H00)";
   const lunarDisplay = isNhaGai
-    ? "Tức ngày 27 tháng 10 năm Bính Ngọ"
-    : "Tức ngày 28 tháng 10 năm Bính Ngọ";
+    ? "Tức ngày 25 tháng 11 năm Bính Ngọ"
+    : "Tức ngày 26 tháng 11 năm Bính Ngọ (Tiệc mừng: 25/11 ÂL)";
 
   const origin =
     typeof window !== "undefined" ? window.location.origin : "https://damcuoiphuoanh.vercel.app";
@@ -366,7 +368,7 @@ export default function TvSlideshowPage() {
             onClick={() => setSide(side === "nha-trai" ? "nha-gai" : "nha-trai")}
             className="px-3 py-1.5 rounded-full bg-rose-600 hover:bg-rose-700 text-white font-semibold transition cursor-pointer"
           >
-            {side === "nha-trai" ? "🤵 Nhà Trai (06.12)" : "👰 Nhà Gái (05.12)"}
+            {side === "nha-trai" ? "🤵 Nhà Trai (02-03.01)" : "👰 Nhà Gái (02.01)"}
           </button>
 
           {/* Đổi bố cục 2 ảnh / 1 ảnh */}
