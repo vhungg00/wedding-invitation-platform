@@ -7,12 +7,8 @@ export default function MusicPlayer() {
   const pathname = usePathname();
   const isNhaGai = pathname?.startsWith("/nha-gai");
 
-  const audioSrc = isNhaGai
-    ? "/yesIDo.mp3"
-    : weddingData.music?.audioUrl || "/may-man.mp3";
-  const songTitle = isNhaGai
-    ? "Yes I Do"
-    : weddingData.music?.songTitle || "May Mắn";
+  const audioSrc = weddingData.music?.audioUrl || "/vay-cuoi.mp3";
+  const songTitle = weddingData.music?.songTitle || "Váy Cưới";
 
   const [isPlaying, setIsPlaying] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);

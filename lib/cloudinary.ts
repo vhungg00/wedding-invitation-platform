@@ -158,7 +158,10 @@ export async function deleteImageFromStorage(url: string): Promise<boolean> {
   if (
     url.startsWith("/album/") ||
     url === "/chu-re.JPG" ||
+    url === "/chu-re.jpg" ||
     url === "/co-dau.JPG" ||
+    url === "/co-dau.jpg" ||
+    url === "/album/anh-chinh.jpg" ||
     url === "/tach-nen.png" ||
     url === "/qr.jpeg"
   ) {

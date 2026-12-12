@@ -32,7 +32,7 @@ const PhotoAlbum: React.FC<PhotoAlbumProps> = ({ photos }) => {
           >
             <div className="aspect-[3/4] relative overflow-hidden rounded-md sm:rounded-lg shadow-md sm:shadow-lg hover:shadow-lg sm:hover:shadow-xl transition-all duration-300 no-scrollbar">
               <Image
-                src={photo.src || "/album/anh-chinh.JPG"}
+                src={photo.src || "/album/anh-chinh.jpg"}
                 alt={photo.alt || "Ảnh cưới"}
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-500"

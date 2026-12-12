@@ -93,8 +93,8 @@
     }
   ],
   "music": {
-    "songTitle": "May Mắn",
-    "audioUrl": "/may-man.mp3",
+    "songTitle": "Váy Cưới",
+    "audioUrl": "/vay-cuoi.mp3",
     "autoPlay": true
   },
   "nhaTrai": {
@@ -194,7 +194,7 @@
   },
   "hero": {
     "title": "THƯ MỜI TIỆC CƯỚI",
-    "backgroundImage": "/tach-nen.jpg",
+    "backgroundImage": "/album/anh-chinh.jpg",
     "weddingDateText": "CHỦ NHẬT - 15H00",
     "dateFormatted": "03 . 01 . 2027"
   },

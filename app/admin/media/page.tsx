@@ -50,15 +50,15 @@ export default function MediaStudioPage() {
   const [statusMessage, setStatusMessage] = useState<{ type: "success" | "error"; text: string } | null>(null);
 
   // State các ảnh
-  const [groomAvatar, setGroomAvatar] = useState("/chu-re.JPG");
-  const [brideAvatar, setBrideAvatar] = useState("/co-dau.JPG");
-  const [heroBg, setHeroBg] = useState("/tach-nen.png");
+  const [groomAvatar, setGroomAvatar] = useState("/chu-re.jpg");
+  const [brideAvatar, setBrideAvatar] = useState("/co-dau.jpg");
+  const [heroBg, setHeroBg] = useState("/album/anh-chinh.jpg");
   const [qrCodeNhaTrai, setQrCodeNhaTrai] = useState("/qr.jpeg");
   const [qrCodeNhaGai, setQrCodeNhaGai] = useState("/qr.jpeg");
   const [invitationImages, setInvitationImages] = useState<InvitationImageItem[]>([
-    { url: "/album/anh-phu-2.JPG", alt: "thu-moi-1" },
-    { url: "/album/anh-phu.JPG", alt: "thu-moi-2" },
-    { url: "/album/anhphu-3.JPG", alt: "thu-moi-3" },
+    { url: "/album/anh-phu-2.jpg", alt: "thu-moi-1" },
+    { url: "/album/anh-phu.jpg", alt: "thu-moi-2" },
+    { url: "/album/anhphu-3.jpg", alt: "thu-moi-3" },
   ]);
   const [album, setAlbum] = useState<PhotoItem[]>([]);
 
@@ -246,10 +246,10 @@ export default function MediaStudioPage() {
       }).catch(console.error);
     }
 
-    const defaultUrls = ["/album/anh-phu-2.JPG", "/album/anh-phu.JPG", "/album/anhphu-3.JPG"];
+    const defaultUrls = ["/album/anh-phu-2.jpg", "/album/anh-phu.jpg", "/album/anhphu-3.jpg"];
     setInvitationImages((prev) => {
       const next = [...prev];
-      next[index] = { ...next[index], url: defaultUrls[index] || "/album/anh-phu.JPG" };
+      next[index] = { ...next[index], url: defaultUrls[index] || "/album/anh-phu.jpg" };
       return next;
     });
     setHasUnsavedChanges(true);
@@ -625,7 +625,7 @@ export default function MediaStudioPage() {
                 Hiển thị ở phần giới thiệu đầu trang và thông tin thiệp cưới.
               </p>
             </div>
-            <span className="text-xs text-gray-400 italic">Fallback: /chu-re.JPG, /co-dau.JPG, /tach-nen.png</span>
+            <span className="text-xs text-gray-400 italic">Fallback: /chu-re.jpg, /co-dau.jpg, /album/anh-chinh.jpg</span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -642,7 +642,7 @@ export default function MediaStudioPage() {
               <div className="w-40 h-52 relative rounded-2xl overflow-hidden border-2 border-dashed border-rose-200 bg-gray-50 flex items-center justify-center shadow-inner group">
                 <ImageWithFallback
                   src={groomAvatar}
-                  fallbackSrc="/chu-re.JPG"
+                  fallbackSrc="/chu-re.jpg"
                   alt="Ảnh Chú Rể"
                   fill
                   className="object-contain transition-transform duration-300 group-hover:scale-105"
@@ -680,13 +680,13 @@ export default function MediaStudioPage() {
                   </div>
                 </label>
 
-                {groomAvatar !== "/chu-re.JPG" && (
+                {groomAvatar !== "/chu-re.jpg" && (
                   <button
                     type="button"
-                    onClick={() => handleResetSingleField("groomAvatar", "/chu-re.JPG")}
+                    onClick={() => handleResetSingleField("groomAvatar", "/chu-re.jpg")}
                     className="w-full py-1.5 text-[11px] text-gray-500 hover:text-rose-600 font-medium transition cursor-pointer"
                   >
-                    Khôi phục ảnh gốc (/chu-re.JPG)
+                    Khôi phục ảnh gốc (/chu-re.jpg)
                   </button>
                 )}
               </div>
@@ -705,7 +705,7 @@ export default function MediaStudioPage() {
               <div className="w-40 h-52 relative rounded-2xl overflow-hidden border-2 border-dashed border-rose-200 bg-gray-50 flex items-center justify-center shadow-inner group">
                 <ImageWithFallback
                   src={brideAvatar}
-                  fallbackSrc="/co-dau.JPG"
+                  fallbackSrc="/co-dau.jpg"
                   alt="Ảnh Cô Dâu"
                   fill
                   className="object-contain transition-transform duration-300 group-hover:scale-105"
@@ -743,13 +743,13 @@ export default function MediaStudioPage() {
                   </div>
                 </label>
 
-                {brideAvatar !== "/co-dau.JPG" && (
+                {brideAvatar !== "/co-dau.jpg" && (
                   <button
                     type="button"
-                    onClick={() => handleResetSingleField("brideAvatar", "/co-dau.JPG")}
+                    onClick={() => handleResetSingleField("brideAvatar", "/co-dau.jpg")}
                     className="w-full py-1.5 text-[11px] text-gray-500 hover:text-rose-600 font-medium transition cursor-pointer"
                   >
-                    Khôi phục ảnh gốc (/co-dau.JPG)
+                    Khôi phục ảnh gốc (/co-dau.jpg)
                   </button>
                 )}
               </div>
@@ -768,7 +768,7 @@ export default function MediaStudioPage() {
               <div className="w-full h-52 relative rounded-2xl overflow-hidden border-2 border-dashed border-amber-200 bg-gray-50 flex items-center justify-center shadow-inner group">
                 <ImageWithFallback
                   src={heroBg}
-                  fallbackSrc="/tach-nen.png"
+                  fallbackSrc="/album/anh-chinh.jpg"
                   alt="Hero Background"
                   fill
                   className="object-contain p-2 transition-transform duration-300 group-hover:scale-105"
@@ -806,13 +806,13 @@ export default function MediaStudioPage() {
                   </div>
                 </label>
 
-                {heroBg !== "/tach-nen.png" && (
+                {heroBg !== "/album/anh-chinh.jpg" && (
                   <button
                     type="button"
-                    onClick={() => handleResetSingleField("heroBg", "/tach-nen.png")}
+                    onClick={() => handleResetSingleField("heroBg", "/album/anh-chinh.jpg")}
                     className="w-full py-1.5 text-[11px] text-gray-500 hover:text-amber-700 font-medium transition cursor-pointer"
                   >
-                    Khôi phục ảnh gốc (/tach-nen.png)
+                    Khôi phục ảnh gốc (/album/anh-chinh.jpg)
                   </button>
                 )}
               </div>
@@ -835,7 +835,7 @@ export default function MediaStudioPage() {
               </p>
             </div>
             <span className="text-xs text-gray-400 italic">
-              Fallback: /album/anh-phu-2.JPG, /album/anh-phu.JPG, /album/anhphu-3.JPG
+              Fallback: /album/anh-phu-2.jpg, /album/anh-phu.jpg, /album/anhphu-3.jpg
             </span>
           </div>
 
@@ -849,8 +849,8 @@ export default function MediaStudioPage() {
 
               <div className="w-36 h-56 relative rounded-2xl overflow-hidden border-2 border-dashed border-rose-200 bg-gray-50 flex items-center justify-center shadow-inner group">
                 <ImageWithFallback
-                  src={invitationImages[0]?.url || "/album/anh-phu-2.JPG"}
-                  fallbackSrc="/album/anh-phu-2.JPG"
+                  src={invitationImages[0]?.url || "/album/anh-phu-2.jpg"}
+                  fallbackSrc="/album/anh-phu-2.jpg"
                   alt="Ảnh Thiệp 1"
                   fill
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
@@ -865,7 +865,7 @@ export default function MediaStudioPage() {
 
                 <button
                   type="button"
-                  onClick={() => setPreviewModalImg({ src: invitationImages[0]?.url || "/album/anh-phu-2.JPG", title: "Ảnh Thiệp Mời 1 (Bên Trái)" })}
+                  onClick={() => setPreviewModalImg({ src: invitationImages[0]?.url || "/album/anh-phu-2.jpg", title: "Ảnh Thiệp Mời 1 (Bên Trái)" })}
                   className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 hover:bg-black/80 text-white opacity-0 group-hover:opacity-100 transition shadow-xs cursor-pointer"
                   title="Xem to ảnh"
                 >
@@ -888,7 +888,7 @@ export default function MediaStudioPage() {
                   </div>
                 </label>
 
-                {invitationImages[0]?.url !== "/album/anh-phu-2.JPG" && (
+                {invitationImages[0]?.url !== "/album/anh-phu-2.jpg" && (
                   <button
                     type="button"
                     onClick={() => handleResetInvitationImage(0)}
@@ -913,8 +913,8 @@ export default function MediaStudioPage() {
 
               <div className="w-40 h-64 relative rounded-2xl overflow-hidden border-2 border-dashed border-amber-300 bg-gray-50 flex items-center justify-center shadow-inner group">
                 <ImageWithFallback
-                  src={invitationImages[1]?.url || "/album/anh-phu.JPG"}
-                  fallbackSrc="/album/anh-phu.JPG"
+                  src={invitationImages[1]?.url || "/album/anh-phu.jpg"}
+                  fallbackSrc="/album/anh-phu.jpg"
                   alt="Ảnh Thiệp 2"
                   fill
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
@@ -929,7 +929,7 @@ export default function MediaStudioPage() {
 
                 <button
                   type="button"
-                  onClick={() => setPreviewModalImg({ src: invitationImages[1]?.url || "/album/anh-phu.JPG", title: "Ảnh Thiệp Mời 2 (Ở Giữa - Chính)" })}
+                  onClick={() => setPreviewModalImg({ src: invitationImages[1]?.url || "/album/anh-phu.jpg", title: "Ảnh Thiệp Mời 2 (Ở Giữa - Chính)" })}
                   className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 hover:bg-black/80 text-white opacity-0 group-hover:opacity-100 transition shadow-xs cursor-pointer"
                   title="Xem to ảnh"
                 >
@@ -952,7 +952,7 @@ export default function MediaStudioPage() {
                   </div>
                 </label>
 
-                {invitationImages[1]?.url !== "/album/anh-phu.JPG" && (
+                {invitationImages[1]?.url !== "/album/anh-phu.jpg" && (
                   <button
                     type="button"
                     onClick={() => handleResetInvitationImage(1)}
@@ -973,8 +973,8 @@ export default function MediaStudioPage() {
 
               <div className="w-36 h-56 relative rounded-2xl overflow-hidden border-2 border-dashed border-rose-200 bg-gray-50 flex items-center justify-center shadow-inner group">
                 <ImageWithFallback
-                  src={invitationImages[2]?.url || "/album/anhphu-3.JPG"}
-                  fallbackSrc="/album/anhphu-3.JPG"
+                  src={invitationImages[2]?.url || "/album/anhphu-3.jpg"}
+                  fallbackSrc="/album/anhphu-3.jpg"
                   alt="Ảnh Thiệp 3"
                   fill
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
@@ -989,7 +989,7 @@ export default function MediaStudioPage() {
 
                 <button
                   type="button"
-                  onClick={() => setPreviewModalImg({ src: invitationImages[2]?.url || "/album/anhphu-3.JPG", title: "Ảnh Thiệp Mời 3 (Bên Phải)" })}
+                  onClick={() => setPreviewModalImg({ src: invitationImages[2]?.url || "/album/anhphu-3.jpg", title: "Ảnh Thiệp Mời 3 (Bên Phải)" })}
                   className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 hover:bg-black/80 text-white opacity-0 group-hover:opacity-100 transition shadow-xs cursor-pointer"
                   title="Xem to ảnh"
                 >
@@ -1012,7 +1012,7 @@ export default function MediaStudioPage() {
                   </div>
                 </label>
 
-                {invitationImages[2]?.url !== "/album/anhphu-3.JPG" && (
+                {invitationImages[2]?.url !== "/album/anhphu-3.jpg" && (
                   <button
                     type="button"
                     onClick={() => handleResetInvitationImage(2)}

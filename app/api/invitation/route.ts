@@ -58,7 +58,12 @@ function getMergedData(dbRecord: any) {
   // 2. Merge DB record overrides
   if (dbRecord.groomAvatar) merged.groom.avatar = dbRecord.groomAvatar;
   if (dbRecord.brideAvatar) merged.bride.avatar = dbRecord.brideAvatar;
-  if (dbRecord.heroBackground) merged.hero.backgroundImage = dbRecord.heroBackground;
+  if (dbRecord.heroBackground) {
+    merged.hero.backgroundImage = dbRecord.heroBackground;
+    if (merged.nhaGai?.hero) {
+      merged.nhaGai.hero.backgroundImage = dbRecord.heroBackground;
+    }
+  }
 
   // QR Nhà Trai
   const traiQr = dbRecord.qrCodeNhaTrai || dbRecord.qrCodeUrl;
