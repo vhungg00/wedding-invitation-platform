@@ -345,7 +345,7 @@ function EnvelopeContent({
                   letterSpacing="1.5"
                   filter="url(#waxShadow)"
                 >
-                  {isNhaGai ? "L & H" : "H & L"}
+                  {isNhaGai ? "O & P" : "P & O"}
                 </text>
 
                 {/* Tiny Heart underneath monogram */}

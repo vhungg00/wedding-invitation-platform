@@ -32,9 +32,9 @@ export default function MediaTab() {
   const [statusMessage, setStatusMessage] = useState<{ type: "success" | "error"; text: string } | null>(null);
 
   // State các ảnh
-  const [groomAvatar, setGroomAvatar] = useState("/chu-re.JPG");
-  const [brideAvatar, setBrideAvatar] = useState("/co-dau.JPG");
-  const [heroBg, setHeroBg] = useState("/tach-nen.png");
+  const [groomAvatar, setGroomAvatar] = useState("/chu-re.jpg");
+  const [brideAvatar, setBrideAvatar] = useState("/co-dau.jpg");
+  const [heroBg, setHeroBg] = useState("/album/anh-chinh.jpg");
   const [qrCodeNhaTrai, setQrCodeNhaTrai] = useState("/qr.jpeg");
   const [qrCodeNhaGai, setQrCodeNhaGai] = useState("/qr.jpeg");
   const [album, setAlbum] = useState<PhotoItem[]>([]);
@@ -309,13 +309,13 @@ export default function MediaTab() {
           <div className="bg-white/95 rounded-2xl border border-rose-100 shadow-sm p-4 flex flex-col items-center text-center space-y-3">
             <div className="w-full flex items-center justify-between text-xs font-semibold text-gray-700 pb-2 border-b">
               <span>🤵 Chú Rể (Trọng Phú)</span>
-              <span className="text-[11px] text-gray-400">Fallback: /chu-re.JPG</span>
+              <span className="text-[11px] text-gray-400">Fallback: /chu-re.jpg</span>
             </div>
 
             <div className="w-28 h-36 relative rounded-xl overflow-hidden border-2 border-dashed border-rose-200 bg-gray-50 flex items-center justify-center group shadow-inner">
               <ImageWithFallback
                 src={groomAvatar}
-                fallbackSrc="/chu-re.JPG"
+                fallbackSrc="/chu-re.jpg"
                 alt="Avatar Chú Rể"
                 fill
                 className="object-contain"
@@ -346,13 +346,13 @@ export default function MediaTab() {
           <div className="bg-white/95 rounded-2xl border border-rose-100 shadow-sm p-4 flex flex-col items-center text-center space-y-3">
             <div className="w-full flex items-center justify-between text-xs font-semibold text-gray-700 pb-2 border-b">
               <span>👰 Cô Dâu (Kim Oanh)</span>
-              <span className="text-[11px] text-gray-400">Fallback: /co-dau.JPG</span>
+              <span className="text-[11px] text-gray-400">Fallback: /co-dau.jpg</span>
             </div>
 
             <div className="w-28 h-36 relative rounded-xl overflow-hidden border-2 border-dashed border-rose-200 bg-gray-50 flex items-center justify-center group shadow-inner">
               <ImageWithFallback
                 src={brideAvatar}
-                fallbackSrc="/co-dau.JPG"
+                fallbackSrc="/co-dau.jpg"
                 alt="Avatar Cô Dâu"
                 fill
                 className="object-contain"
@@ -383,13 +383,13 @@ export default function MediaTab() {
           <div className="bg-white/95 rounded-2xl border border-rose-100 shadow-sm p-4 flex flex-col items-center text-center space-y-3">
             <div className="w-full flex items-center justify-between text-xs font-semibold text-gray-700 pb-2 border-b">
               <span>🖼️ Ảnh Nền Bìa (Hero)</span>
-              <span className="text-[11px] text-gray-400">Fallback: /tach-nen.png</span>
+              <span className="text-[11px] text-gray-400">Fallback: /album/anh-chinh.jpg</span>
             </div>
 
             <div className="w-28 h-36 relative rounded-xl overflow-hidden border-2 border-dashed border-rose-200 bg-gray-50 flex items-center justify-center group shadow-inner">
               <ImageWithFallback
                 src={heroBg}
-                fallbackSrc="/tach-nen.png"
+                fallbackSrc="/album/anh-chinh.jpg"
                 alt="Hero Background"
                 fill
                 className="object-contain"

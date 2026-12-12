@@ -29,16 +29,16 @@ interface WishItem {
 }
 
 const DEFAULT_PHOTOS = [
-  "/album/anh-chinh.JPG",
-  "/album/anh-cuoi.JPG",
-  "/album/anh-phu-2.JPG",
-  "/album/anh-phu.JPG",
-  "/album/anhphu-3.JPG",
-  "/album/anhphu-4.JPG",
-  "/album/anhphu-5.JPG",
-  "/album/anhphu-6.JPG",
-  "/chu-re.JPG",
-  "/co-dau.JPG",
+  "/album/anh-chinh.jpg",
+  "/album/anh-cuoi.jpg",
+  "/album/anh-phu-2.jpg",
+  "/album/anh-phu.jpg",
+  "/album/anhphu-3.jpg",
+  "/album/anhphu-4.jpg",
+  "/album/anhphu-5.jpg",
+  "/album/anhphu-6.jpg",
+  "/chu-re.jpg",
+  "/co-dau.jpg",
 ];
 
 const FALLBACK_WISHES: WishItem[] = [
