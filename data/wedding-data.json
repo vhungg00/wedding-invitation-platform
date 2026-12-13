@@ -156,27 +156,27 @@
   },
   "nhaGai": {
     "title": "Lễ Vu Quy - Thiệp Cưới Kim Oanh & Trọng Phú",
-    "description": "Thư mời tiệc mừng Lễ Vu Quy Kim Oanh & Trọng Phú - 02.01.2027",
+    "description": "Thư mời tiệc mừng Lễ Vu Quy Kim Oanh & Trọng Phú - 03.01.2027",
     "hero": {
       "title": "THƯ MỜI TIỆC CƯỚI",
       "backgroundImage": "/album/anh-chinh.jpg",
-      "weddingDateText": "THỨ BẢY - 16H00",
-      "dateFormatted": "02 . 01 . 2027"
+      "weddingDateText": "CHỦ NHẬT - 09H00",
+      "dateFormatted": "03 . 01 . 2027"
     },
     "events": [
       {
-        "title": "LỄ VU QUY & TIỆC CƯỚI",
+        "title": "TIỆC MỪNG & BỮA CƠM THÂN MẬT",
         "subtitle": "Tại gia đình nhà gái",
-        "time": "16h00",
-        "dayOfWeek": "Thứ Bảy",
+        "time": "09h00",
+        "dayOfWeek": "Chủ Nhật",
         "solarDate": {
-          "day": 2,
+          "day": 3,
           "month": 1,
           "year": 2027
         },
-        "lunarDate": "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
+        "lunarDate": "Tức Ngày 26 Tháng 11 Năm Bính Ngọ",
         "venueName": "Tại gia đình nhà gái",
-        "timeRange": "16H00",
+        "timeRange": "09H00",
         "address": "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
         "mapUrl": "https://maps.google.com/maps?q=T%E1%BB%95+d%C3%A2n+ph%E1%BB%91+%C4%90%E1%BA%A1i+Ph%E1%BA%A9m,+Ph%C6%B0%E1%BB%9Dng+Ch%C6%B0%C6%A1ng+M%E1%BB%B9,+H%C3%A0+N%E1%BB%99i&output=embed"
       }
@@ -231,15 +231,15 @@
     },
     {
       "side": "nha-gai",
-      "title": "Lễ Vu Quy & Tiệc Cưới",
-      "time": "16h00",
-      "dayOfWeek": "Thứ Bảy",
+      "title": "Tiệc Mừng & Bữa Cơm Thân Mật",
+      "time": "09h00",
+      "dayOfWeek": "Chủ Nhật",
       "solarDate": {
-        "day": 2,
+        "day": 3,
         "month": 1,
         "year": 2027
       },
-      "lunarDate": "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
+      "lunarDate": "Tức Ngày 26 Tháng 11 Năm Bính Ngọ",
       "venueName": "Tại gia đình nhà gái",
       "address": "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
       "mapUrl": "https://maps.google.com/maps?q=T%E1%BB%95+d%C3%A2n+ph%E1%BB%91+%C4%90%E1%BA%A1i+Ph%E1%BA%A9m,+Ph%C6%B0%E1%BB%9Dng+Ch%C6%B0%C6%A1ng+M%E1%BB%B9,+H%C3%A0+N%E1%BB%99i&output=embed"

@@ -113,13 +113,13 @@ const extractFormData = (d: any): WeddingFormData => {
     traiFeastSolarYear: ntFeast?.solarDate?.year ?? 2027,
     traiFeastLunarDate: ntFeast?.lunarDate || "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
 
-    gaiTitle: ngEvent?.title || "LỄ VU QUY & TIỆC CƯỚI",
-    gaiTime: ngEvent?.time || "16h00",
-    gaiDayOfWeek: ngEvent?.dayOfWeek || "Thứ Bảy",
-    gaiSolarDay: String(ngEvent?.solarDate?.day ?? 2).padStart(2, "0"),
+    gaiTitle: ngEvent?.title || "TIỆC MỪNG & BỮA CƠM THÂN MẬT",
+    gaiTime: ngEvent?.time || "09h00",
+    gaiDayOfWeek: ngEvent?.dayOfWeek || "Chủ Nhật",
+    gaiSolarDay: String(ngEvent?.solarDate?.day ?? 3).padStart(2, "0"),
     gaiSolarMonth: String(ngEvent?.solarDate?.month ?? 1).padStart(2, "0"),
     gaiSolarYear: ngEvent?.solarDate?.year ?? 2027,
-    gaiLunarDate: ngEvent?.lunarDate || "Tức Ngày 25 Tháng 11 Năm Bính Ngọ",
+    gaiLunarDate: ngEvent?.lunarDate || "Tức Ngày 26 Tháng 11 Năm Bính Ngọ",
     gaiVenueName: ngEvent?.venueName || "Tại gia đình nhà gái",
     gaiAddress: ngEvent?.address || d.bride?.address || "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội",
     gaiMapUrl: ngEvent?.mapUrl || "",
@@ -987,7 +987,7 @@ export default function WeddingInfoAdminPage() {
                 value={formData.gaiLunarDate}
                 onChange={(e) => handleChange("gaiLunarDate", e.target.value)}
                 className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:border-amber-400 focus:ring-2 focus:ring-amber-100 text-xs text-gray-800 outline-hidden transition"
-                placeholder="VD: Tức Ngày 25 Tháng 11 Năm Bính Ngọ"
+                placeholder="VD: Tức Ngày 26 Tháng 11 Năm Bính Ngọ"
               />
             </div>
 

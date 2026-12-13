@@ -294,11 +294,11 @@ export async function generateInvitationCardBlob(
 
   // Thời gian
   const timeText = isNhaGai
-    ? "16h00 • Thứ Bảy, 02.01.2027"
+    ? "09h00 • Chủ Nhật, 03.01.2027"
     : "15h00 • CN, 03.01.2027";
   const lunarText = isNhaGai
-    ? "(Tức ngày 25 tháng 11 năm Bính Ngọ)"
-    : "Ăn cỗ: 16h00 T7, 02.01.2027 (25/11 ÂL)";
+    ? "(Tức ngày 26 tháng 11 năm Bính Ngọ)"
+    : "Ăn cỗ: 15h00 T7, 02.01.2027 (25/11 ÂL)";
   const venueTitle = isNhaGai ? "Tại: Gia đình Nhà Gái" : "Tại: Gia đình Nhà Trai";
   const addressText = isNhaGai
     ? "KDC 3, TDP Đại Phẩm, P. Chương Mỹ, Hà Nội"

@@ -9,8 +9,8 @@ export const getInvitationMessage = (
   const path = isNhaGai ? "/nha-gai" : "";
   const guestUrl = `${origin}${path}?g=${guest.slug || encodeURIComponent(guest.name)}`;
   const weddingDate = isNhaGai
-    ? "Thứ Bảy, ngày 02.01.2027 (16h00)"
-    : "15h00 Chủ Nhật, ngày 03.01.2027 (Tiệc mừng / Giờ ăn cỗ: 16h00 Thứ Bảy, ngày 02.01.2027 - tức 25/11 ÂL)";
+    ? "09h00 Chủ Nhật, ngày 03.01.2027 (tức 26/11 ÂL)"
+    : "15h00 Chủ Nhật, ngày 03.01.2027 (Tiệc mừng / Giờ ăn cỗ: 15h00 Thứ Bảy, ngày 02.01.2027 - tức 25/11 ÂL)";
   const eventName = isNhaGai ? "Lễ Vu Quy" : "Lễ Thành Hôn";
   const brideName = customBrideName || "Kim Oanh";
 

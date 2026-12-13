@@ -51,13 +51,13 @@ export default function NhaGaiPage() {
     nhaGaiData?.hero?.weddingDateText ||
     (tiecVuQuy
       ? `${tiecVuQuy.dayOfWeek.toUpperCase()} - ${tiecVuQuy.time}`
-      : "THỨ BẢY - 16H00");
+      : "CHỦ NHẬT - 09H00");
 
   const formattedDate =
     nhaGaiData?.hero?.dateFormatted ||
     (tiecVuQuy
       ? `${String(tiecVuQuy.solarDate.day).padStart(2, "0")} . ${String(tiecVuQuy.solarDate.month).padStart(2, "0")} . ${tiecVuQuy.solarDate.year}`
-      : "02 . 01 . 2027");
+      : "03 . 01 . 2027");
 
   const primaryAddress =
     tiecVuQuy?.address || commonData.bride?.address || "Khu dân cư 3, Tổ dân phố Đại Phẩm, Phường Chương Mỹ, Thành Phố Hà Nội";
@@ -502,8 +502,8 @@ export default function NhaGaiPage() {
         <CountdownTimer
           year={tiecVuQuy?.solarDate?.year || 2027}
           month={tiecVuQuy?.solarDate?.month || 1}
-          day={tiecVuQuy?.solarDate?.day || 2}
-          time={tiecVuQuy?.time || "16h00"}
+          day={tiecVuQuy?.solarDate?.day || 3}
+          time={tiecVuQuy?.time || "09h00"}
           title="Đếm ngược ngày chung đôi"
           subtitle="SAVE THE DATE"
         />
@@ -514,7 +514,7 @@ export default function NhaGaiPage() {
             className="w-full h-full"
             month={tiecVuQuy?.solarDate?.month || 1}
             year={tiecVuQuy?.solarDate?.year || 2027}
-            weddingDay={tiecVuQuy?.solarDate?.day || 2}
+            weddingDay={tiecVuQuy?.solarDate?.day || 3}
             secondaryDay={
               leVuQuy?.solarDate?.month === tiecVuQuy?.solarDate?.month &&
               leVuQuy?.solarDate?.year === tiecVuQuy?.solarDate?.year

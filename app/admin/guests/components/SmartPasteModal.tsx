@@ -183,7 +183,7 @@ Chị Mai Hương (Bạn Đại học)`);
               className="w-full px-3 py-2 rounded-xl border border-gray-300 text-xs focus:outline-rose-500 bg-white"
             >
               <option value="nha-trai">🤵 Nhà Trai (Lễ Thành Hôn - 03.01.2027)</option>
-              <option value="nha-gai">👰 Nhà Gái (Lễ Vu Quy - 02.01.2027)</option>
+              <option value="nha-gai">👰 Nhà Gái (Lễ Vu Quy - 03.01.2027)</option>
             </select>
           </div>
 

@@ -473,7 +473,7 @@ export default function GuestsTab({
               onSelect={(val) => setNewGuestSide(val as any)}
               options={[
                 { label: "Nhà Trai (02 - 03.01.2027)", value: "nha-trai" },
-                { label: "Nhà Gái (02.01.2027)", value: "nha-gai" },
+                { label: "Nhà Gái (CN, 03.01.2027)", value: "nha-gai" },
               ]}
             />
           </div>

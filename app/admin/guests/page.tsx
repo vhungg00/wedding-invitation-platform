@@ -899,7 +899,7 @@ export default function GuestsMasterPage() {
                   options={[
                     { label: "Tất cả các bên", value: "all" },
                     { label: "🤵 Nhà Trai (02-03.01)", value: "nha-trai" },
-                    { label: "👰 Nhà Gái (02.01)", value: "nha-gai" },
+                    { label: "👰 Nhà Gái (03.01)", value: "nha-gai" },
                   ]}
                 />
               </div>
@@ -1057,7 +1057,7 @@ export default function GuestsMasterPage() {
                     className="w-full px-3 py-2 rounded-xl border border-gray-300 focus:outline-rose-500 bg-white"
                   >
                     <option value="nha-trai">🤵 Nhà Trai (02-03.01)</option>
-                    <option value="nha-gai">👰 Nhà Gái (02.01)</option>
+                    <option value="nha-gai">👰 Nhà Gái (03.01)</option>
                   </select>
                 </div>
               </div>
